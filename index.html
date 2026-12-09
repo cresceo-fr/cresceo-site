@@ -52,6 +52,7 @@
 
   <!-- Design system V2.0 (cresceo.css) -->
   <link rel="stylesheet" href="assets/css/cresceo.css">
+  <link rel="stylesheet" href="/assets/css/parcours.css">
 
   <!-- Schema.org -->
   <script type="application/ld+json">
@@ -405,7 +406,7 @@
         <li><a href="#pourquoi">Pourquoi Cresceo</a></li>
         <li><a href="#experts">Experts</a></li>
         <li><a href="/blog/">Blog</a></li>
-        <li><a href="#contact" class="nav-cta">Obtenir un devis</a></li>
+        <li><a href="/besoin" class="nav-cta">Décrire mon besoin</a></li>
       </ul>
     </div>
   </nav>
@@ -415,7 +416,7 @@
     <a href="#prevention" class="section-nav-link section-nav-link--hse">Prévention</a>
     <a href="#productivite" class="section-nav-link section-nav-link--lean">Productivité</a>
     <a href="#experts" class="section-nav-link">Experts</a>
-    <a href="#contact" class="section-nav-link section-nav-link--cta">Devis</a>
+    <a href="/besoin" class="section-nav-link section-nav-link--cta">Mon besoin</a>
   </div>
 
   <main>
@@ -478,7 +479,7 @@
       <p class="hero-common-subtitle">En 3 visites, vos équipes développent des compétences durables — et deviennent autonomes.</p>
 
       <div class="hero-ctas">
-        <a href="#contact" class="btn btn-primary">Obtenir un devis</a>
+        <a href="/besoin" class="btn btn-primary">Décrire mon besoin</a>
         <a href="#formations" class="btn btn-outline">Voir les programmes</a>
       </div>
 
@@ -740,7 +741,7 @@
                 Les acteurs de la prévention dans l'entreprise
               </li>
             </ol>
-            <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem;">Obtenir un devis</a>
+            <a href="/besoin#secu" class="btn btn-primary" style="margin-top:1.5rem;">Décrire mon besoin</a>
           </div>
         </div>
       </div>
@@ -893,7 +894,7 @@
               Plan de progrès personnel et pérennisation
             </li>
           </ol>
-          <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem;background:var(--orange-signal);">Obtenir un devis</a>
+          <a href="/besoin#lean" class="btn btn-primary" style="margin-top:1.5rem;background:var(--orange-signal);">Décrire mon besoin</a>
         </div>
       </div>
     </div>
@@ -1086,7 +1087,7 @@
       </div>
 
       <div style="text-align:center;margin-top:2rem;">
-        <a href="#contact" class="btn btn-primary">Obtenir un devis</a>
+        <a href="/besoin" class="btn btn-primary">Décrire mon besoin</a>
       </div>
     </div>
   </section>
@@ -1132,99 +1133,20 @@
   </section>
   <!-- /FAQ -->
 
-  <!-- ==================== CTA FINAL / DEVIS ==================== -->
+  <!-- ==================== PARCOURS BESOIN (composant partagé assets/js/parcours.js) ==================== -->
   <section class="cta-section" id="contact">
-    <div class="cta-inner">
+    <div class="cta-inner pb-inner">
       <div class="cta-text">
-        <h2>Obtenez votre devis en 30 secondes</h2>
-        <p>Renseignez vos besoins, recevez une estimation instantanée et un programme détaillé par email.</p>
+        <h2>Dites-nous votre besoin, nous trouvons l'expert</h2>
+        <p>Un formateur du BTP ou de l'industrie qui connaît votre métier, et un programme construit sur vos chantiers et vos outils. Un associé Cresceo vous rappelle sous 48 h.</p>
+        <ul class="pb-reas"><li>Diagnostic offert</li><li>Sans engagement</li><li>Organisme certifié Qualiopi</li></ul>
         <div class="cta-opco">
-          <strong>Prise en charge possible jusqu'à 100%</strong><br>
-          Nos formations sécurité chantier sont éligibles au financement OPCO Constructys (BTP) et FAF (Fonds d'Assurance Formation pour les indépendants). Votre reste à charge peut être nul.
+          <strong>Le financement, sans promesse intenable</strong><br>
+          Nous identifions votre OPCO, montons le dossier de prise en charge et vous donnons votre reste à charge avant tout engagement. Il dépend de votre OPCO, de votre effectif et du budget déjà utilisé dans l'année.
         </div>
       </div>
 
-      <div class="devis-form" id="devisForm">
-        <h3>Demande de devis</h3>
-        <form id="quoteForm" action="https://formspree.io/f/mkopnwgr" method="POST">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Nom / Prénom</label>
-              <input type="text" id="name" name="name" required>
-            </div>
-            <div class="form-group">
-              <label for="email">Email professionnel</label>
-              <input type="email" id="email" name="email" required>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="fonction">Fonction</label>
-              <select id="fonction" name="fonction" required>
-                <option value="">Sélectionnez...</option>
-                <option value="Dirigeant / Direction générale">Dirigeant / Direction générale</option>
-                <option value="DRH / Responsable formation">DRH / Responsable formation</option>
-                <option value="Conducteur de travaux">Conducteur de travaux</option>
-                <option value="Chef de chantier">Chef de chantier</option>
-                <option value="Préventeur / HSE">Préventeur / HSE</option>
-                <option value="Élu CSE">Élu CSE</option>
-                <option value="Autre">Autre</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="entreprise">Entreprise <span style="font-weight:400;color:#a0aec0;font-size:0.78rem;">(facultatif)</span></label>
-              <input type="text" id="entreprise" name="entreprise">
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="formation">Formation qui vous intéresse</label>
-            <select id="formation" name="formation" required>
-              <option value="1.1 Regard Sécurité" selected>1.1 Regard Sécurité — Détecter plus de risques grâce à l'IA</option>
-              <option value="2.2 Piloter la Prévention">2.2 Piloter la Prévention grâce à l'IA</option>
-              <option value="2.3 Piloter la Productivité">2.3 Piloter la Productivité grâce à l'IA</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="besoin">Votre besoin <span style="font-weight:400;color:#a0aec0;font-size:0.78rem;">(facultatif &mdash; pour estimation)</span></label>
-            <select id="besoin" name="besoin" onchange="updateDevis()">
-              <option value="">Sélectionnez...</option>
-              <option value="individuel">Je souhaite me former moi-même</option>
-              <option value="groupe">Je souhaite former une ou plusieurs équipes</option>
-            </select>
-          </div>
-
-          <div class="form-group" id="nbGroup" style="display:none;">
-            <label for="nb">Nombre de personnes à former</label>
-            <select id="nb" name="nb_personnes" onchange="updateDevis()">
-              <option value="1">1 à 5 personnes</option>
-              <option value="2">6 à 10 personnes</option>
-              <option value="3">11 à 20 personnes</option>
-              <option value="4">Plus de 20 personnes</option>
-            </select>
-          </div>
-
-          <input type="hidden" name="estimation" id="estimationField">
-          <input type="hidden" name="_subject" value="Nouveau devis Cresceo">
-
-          <button type="submit" class="btn-submit">Recevoir mon devis détaillé</button>
-          <p class="form-note">Réponse sous 24h &mdash; ou <a href="mailto:contact@cresceo.fr" style="color:var(--vert-tech);">contact@cresceo.fr</a></p>
-        </form>
-
-        <div class="devis-success" id="devisSuccess">
-          <div class="success-icon">&#10003;</div>
-          <h3>Merci pour votre demande !</h3>
-          <p id="successMessage">Vous recevrez votre devis détaillé et le programme complet sous 24h.</p>
-          <div class="devis-estimate" id="devisEstimateSuccess">
-            <div class="estimate-label">Estimation indicative</div>
-            <div class="estimate-price" id="estimatePriceSuccess"></div>
-            <div class="estimate-detail" id="estimateDetailSuccess"></div>
-            <div class="estimate-opco">Potentiellement pris en charge à 100% par votre OPCO ou FAF</div>
-          </div>
-        </div>
-      </div>
+      <div class="pb-card" data-parcours></div>
     </div>
   </section>
 
@@ -1232,7 +1154,7 @@
 
   <noscript>
     <div style="text-align:center;padding:2rem;background:#112331;color:#fff;">
-      Le formulaire de devis nécessite JavaScript. Vous pouvez nous contacter directement à <a href="mailto:contact@cresceo.fr" style="color:#079b85;">contact@cresceo.fr</a>
+      Le formulaire nécessite JavaScript. Vous pouvez nous contacter directement à <a href="mailto:contact@cresceo.fr" style="color:#079b85;">contact@cresceo.fr</a>
     </div>
   </noscript>
 
@@ -1324,109 +1246,6 @@
       }
     });
 
-    // ==================== DEVIS CALCULATOR ====================
-    var lastEstimation = null;
-
-    function updateDevis() {
-      var besoin = document.getElementById('besoin').value;
-      var formation = document.getElementById('formation').value;
-      var nbGroup = document.getElementById('nbGroup');
-      var hiddenField = document.getElementById('estimationField');
-
-      lastEstimation = null;
-
-      if (formation !== 'Regard Sécurité') {
-        nbGroup.style.display = 'none';
-        return;
-      }
-
-      if (besoin === 'groupe') {
-        nbGroup.style.display = 'block';
-      } else if (besoin === 'individuel') {
-        nbGroup.style.display = 'none';
-      } else {
-        nbGroup.style.display = 'none';
-        return;
-      }
-
-      var prixParticipant = 400;
-
-      if (besoin === 'individuel') {
-        lastEstimation = {
-          price: prixParticipant + ' \u20ac HT',
-          detail: 'Formation + acc\u00e8s technologie IA \u2014 1 journ\u00e9e sur chantier'
-        };
-        hiddenField.value = prixParticipant + '\u20ac HT - individuel';
-      } else {
-        var nb = document.getElementById('nb').value;
-        if (nb === '1') {
-          var total = 3 * prixParticipant;
-          lastEstimation = {
-            price: '\u00c0 partir de ' + total.toLocaleString('fr-FR') + ' \u20ac HT',
-            detail: prixParticipant + ' \u20ac/participant \u2014 1 \u00e0 5 personnes'
-          };
-          hiddenField.value = 'Groupe 1-5 pers. \u00e0 partir de ' + total + '\u20ac HT';
-        } else if (nb === '2') {
-          var total = 6 * prixParticipant;
-          lastEstimation = {
-            price: '\u00c0 partir de ' + total.toLocaleString('fr-FR') + ' \u20ac HT',
-            detail: prixParticipant + ' \u20ac/participant \u2014 6 \u00e0 10 personnes (1 session)'
-          };
-          hiddenField.value = 'Groupe 6-10 pers. \u00e0 partir de ' + total + '\u20ac HT';
-        } else if (nb === '3') {
-          lastEstimation = {
-            price: 'Devis sur mesure',
-            detail: '11 \u00e0 20 personnes \u2014 tarif intra-entreprise'
-          };
-          hiddenField.value = 'Groupe 11-20 pers. - devis sur mesure';
-        } else {
-          lastEstimation = {
-            price: 'Devis sur mesure',
-            detail: '+20 personnes \u2014 nous vous recontactons avec une offre adapt\u00e9e'
-          };
-          hiddenField.value = 'Groupe +20 pers. - devis sur mesure';
-        }
-      }
-    }
-
-    // Form submission via Formspree
-    document.getElementById('quoteForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      var form = e.target;
-      var formData = new FormData(form);
-
-      // Run calculator one last time to capture estimation
-      updateDevis();
-
-      fetch(form.action, {
-        method: 'POST',
-        body: formData,
-        headers: { 'Accept': 'application/json' }
-      }).then(function(response) {
-        if (response.ok) {
-          var formation = document.getElementById('formation').value;
-          var msg = document.getElementById('successMessage');
-          var estimateDiv = document.getElementById('devisEstimateSuccess');
-
-          if (formation === 'Regard Sécurité' && lastEstimation) {
-            msg.textContent = 'Nos équipes vous transmettront un devis détaillé et le programme complet sous 24h.';
-            document.getElementById('estimatePriceSuccess').textContent = lastEstimation.price;
-            document.getElementById('estimateDetailSuccess').textContent = lastEstimation.detail;
-            estimateDiv.style.display = 'block';
-          } else {
-            msg.textContent = 'Nos équipes vont vous transmettre un devis personnalisé sous 24h.';
-            estimateDiv.style.display = 'none';
-          }
-          document.getElementById('devisForm').querySelector('form').style.display = 'none';
-          document.getElementById('devisSuccess').style.display = 'block';
-        } else {
-          alert('Erreur lors de l\u2019envoi. Vous pouvez nous joindre \u00e0 contact@cresceo.fr');
-        }
-      }).catch(function() {
-        alert('Erreur r\u00e9seau. Vous pouvez nous joindre \u00e0 contact@cresceo.fr');
-      });
-    });
-
     // Cookie consent
     (function() {
       var consent = localStorage.getItem('cresceo_consent');
@@ -1470,5 +1289,6 @@
     });
   </script>
 
+  <script src="/assets/js/parcours.js" defer></script>
 </body>
 </html>
