@@ -16,9 +16,9 @@
   --space-2xl: 5rem;
 
   /* Border-radius */
-  --radius-sm: 4px;   /* boutons */
-  --radius-md: 8px;   /* cards */
-  --radius-lg: 12px;  /* héros, blocs majeurs */
+  --radius-sm: 0;   /* boutons */
+  --radius-md: 0;   /* cards */
+  --radius-lg: 0;  /* héros, blocs majeurs */
 
   /* Boutons (tailles unifiées) */
   --btn-padding-y: 0.85rem;
@@ -35,7 +35,7 @@
   background: var(--vert-tech);
   color: var(--blanc);
   padding: var(--btn-padding-y) var(--btn-padding-x);
-  border-radius: var(--radius-sm);
+  border-radius: 0;
   font-family: 'Montserrat', sans-serif;
   font-size: var(--btn-font-size);
   font-weight: 600;
@@ -70,7 +70,7 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   padding: 0.3rem 0.8rem;
-  border-radius: var(--radius-sm);
+  border-radius: 0;
   background: rgba(7, 155, 133, 0.12);
   color: var(--vert-tech);
 }
@@ -96,7 +96,7 @@
   background: var(--blanc);
   border: 1px solid var(--gris-border);
   border-top: 3px solid var(--vert-tech);
-  border-radius: var(--radius-md);
+  border-radius: 0;
   padding: 1.2rem;
   text-align: center;
 }
@@ -156,7 +156,7 @@
   background: var(--blanc);
   border: 1px solid var(--gris-border);
   border-left: 3px solid var(--vert-tech);
-  border-radius: var(--radius-md);
+  border-radius: 0;
   padding: 1.5rem;
 }
 .cr-feature-card--lean { border-left-color: var(--orange-signal); }
@@ -229,7 +229,7 @@
 .cr-partner-card {
   background: var(--blanc);
   border: 1px solid var(--gris-border);
-  border-radius: var(--radius-md);
+  border-radius: 0;
   padding: 1.3rem 1.5rem;
   display: flex;
   align-items: center;
@@ -247,7 +247,7 @@
   align-items: center;
   justify-content: center;
   background: var(--gris-clair);
-  border-radius: var(--radius-sm);
+  border-radius: 0;
   color: var(--bleu-profond);
   font-family: 'Montserrat', sans-serif;
   font-size: 0.8rem;
@@ -337,7 +337,7 @@
   gap: 1rem;
   background: linear-gradient(135deg, rgba(7,155,133,0.06), rgba(7,155,133,0.02));
   border: 1px solid rgba(7, 155, 133, 0.22);
-  border-radius: var(--radius-md);
+  border-radius: 0;
   padding: 1rem 1.3rem;
   text-decoration: none;
   color: inherit;
@@ -389,7 +389,7 @@
 }
 .cr-pillar-link {
   padding: 0.7rem 1.5rem;
-  border-radius: var(--radius-md);
+  border-radius: 0;
   border: 1px solid var(--gris-border);
   color: var(--gris-texte);
   font-family: 'Montserrat', sans-serif;
@@ -440,7 +440,7 @@
 }
 .cr-cookie-banner button {
   padding: 0.5rem 1.2rem;
-  border-radius: var(--radius-sm);
+  border-radius: 0;
   font-family: 'Montserrat', sans-serif;
   font-size: 0.85rem;
   font-weight: 600;

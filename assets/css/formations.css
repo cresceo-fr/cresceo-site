@@ -39,7 +39,7 @@ body {
   display: flex; align-items: center; justify-content: space-between; height: 70px;
 }
 .nav-logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
-.nav-logo img { height: 44px; width: auto; }
+.nav-logo img { height: 36px; width: auto; display: block; }
 .nav-logo-text {
   font-family: 'Montserrat', sans-serif; font-size: 1.5rem;
   font-weight: 700; color: var(--blanc); letter-spacing: -0.01em;
@@ -53,7 +53,7 @@ body {
 .nav-links a:hover { color: var(--blanc); }
 .nav-cta {
   background: var(--vert-tech); color: var(--blanc) !important;
-  padding: 0.5rem 1.2rem; border-radius: 4px; font-weight: 600 !important;
+  padding: 0.5rem 1.2rem; border-radius: 0; font-weight: 600 !important;
 }
 .nav-cta:hover { background: #068a76; }
 .nav-hamburger {
@@ -62,7 +62,7 @@ body {
 }
 .nav-hamburger span {
   display: block; width: 24px; height: 2px; background: var(--blanc);
-  border-radius: 2px; transition: transform 0.3s, opacity 0.3s;
+  border-radius: 0; transition: transform 0.3s, opacity 0.3s;
 }
 .nav-hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
 .nav-hamburger.active span:nth-child(2) { opacity: 0; }
@@ -118,7 +118,7 @@ body {
 .fiche-badge {
   display: inline-block;
   padding: 0.4rem 1rem;
-  border-radius: 4px;
+  border-radius: 0;
   font-family: 'Montserrat', sans-serif;
   font-size: 0.7rem;
   font-weight: 700;
@@ -154,7 +154,7 @@ body {
   margin-bottom: 2rem;
   padding: 1rem 1.5rem;
   background: var(--gris-clair);
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 .fiche-meta-item {
@@ -237,7 +237,7 @@ body {
 .btn {
   display: inline-flex; align-items: center; gap: 0.5rem;
   font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.9rem;
-  text-decoration: none; padding: 0.7rem 1.5rem; border-radius: 4px;
+  text-decoration: none; padding: 0.7rem 1.5rem; border-radius: 0;
   transition: all 0.2s; border: none; cursor: pointer;
 }
 .btn-primary { background: var(--vert-tech); color: var(--blanc); }
@@ -280,7 +280,7 @@ body {
 
 .coaching-card {
   padding: 1.5rem;
-  border-radius: 8px;
+  border-radius: 0;
   border: 1px solid var(--gris-border);
 }
 
@@ -314,7 +314,7 @@ body {
 
 .info-box-inner {
   background: var(--gris-clair);
-  border-radius: 8px;
+  border-radius: 0;
   padding: 2rem;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -400,3 +400,9 @@ body {
   .info-box-inner { grid-template-columns: 1fr; }
   .indicateurs-grid { grid-template-columns: repeat(2, 1fr) !important; }
 }
+
+/* ==================== NAV CTA CHARTE ====================
+   Orange Signal réservé à l'action, angles nets (charte « Ascension & précision »). */
+.nav-cta, a.nav-cta { background: var(--orange-signal) !important; color: var(--bleu-profond) !important; border-radius: 0 !important; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%); }
+.nav-cta:hover, a.nav-cta:hover { background: var(--orange-signal) !important; filter: brightness(1.06); transform: none !important; }
+.nav-logo img { height: 36px; width: auto; display: block; }

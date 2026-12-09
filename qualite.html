@@ -75,10 +75,10 @@
     .nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
     .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-family: 'Montserrat', sans-serif; font-size: 0.85rem; font-weight: 500; transition: color 0.2s; }
     .nav-links a:hover { color: var(--blanc); }
-    .nav-cta { background: var(--vert-tech); color: var(--blanc) !important; padding: 0.5rem 1.2rem; border-radius: 4px; font-weight: 600 !important; }
+    .nav-cta { background: var(--vert-tech); color: var(--blanc) !important; padding: 0.5rem 1.2rem; border-radius:0; font-weight: 600 !important; }
     .nav-cta:hover { background: #068a76; }
     .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
-    .nav-hamburger span { display: block; width: 24px; height: 2px; background: var(--blanc); border-radius: 2px; transition: transform 0.3s, opacity 0.3s; }
+    .nav-hamburger span { display: block; width: 24px; height: 2px; background: var(--blanc); border-radius:0; transition: transform 0.3s, opacity 0.3s; }
     .nav-hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
     .nav-hamburger.active span:nth-child(2) { opacity: 0; }
     .nav-hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
@@ -95,7 +95,7 @@
 
     /* QUALIOPI HERO */
     .qualiopi-hero { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem 1rem; }
-    .qualiopi-card { background: linear-gradient(135deg, rgba(7,155,133,0.06), rgba(7,155,133,0.02)); border: 1px solid rgba(7,155,133,0.2); border-radius: 10px; padding: 2rem; display: flex; gap: 1.5rem; align-items: flex-start; }
+    .qualiopi-card { background: linear-gradient(135deg, rgba(7,155,133,0.06), rgba(7,155,133,0.02)); border: 1px solid rgba(7,155,133,0.2); border-radius:0; padding: 2rem; display: flex; gap: 1.5rem; align-items: flex-start; }
     .qualiopi-shield { flex-shrink: 0; width: 56px; height: 56px; background: var(--vert-tech); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--blanc); }
     .qualiopi-text h2 { font-family: 'Montserrat', sans-serif; font-size: 1.3rem; font-weight: 700; color: var(--bleu-profond); margin-bottom: 0.5rem; }
     .qualiopi-text p { color: var(--gris-texte); font-size: 0.95rem; line-height: 1.7; }
@@ -119,7 +119,7 @@
 
     /* INDICATEURS GRID */
     .indicateurs-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.8rem; margin-top: 1rem; }
-    .indicateur-card { background: var(--blanc); border: 1px solid var(--gris-border); border-top: 3px solid var(--vert-tech); border-radius: 6px; padding: 1.2rem 0.8rem; text-align: center; }
+    .indicateur-card { background: var(--blanc); border: 1px solid var(--gris-border); border-top: 3px solid var(--vert-tech); border-radius:0; padding: 1.2rem 0.8rem; text-align: center; }
     .indicateur-val { font-family: 'Montserrat', sans-serif; font-size: 1.6rem; font-weight: 700; color: var(--vert-tech); }
     .indicateur-lbl { font-size: 0.8rem; color: var(--gris-texte); margin-top: 0.3rem; }
     .indicateur-sub { font-size: 0.7rem; color: #a0aec0; margin-top: 0.2rem; }
@@ -129,7 +129,7 @@
     }
 
     /* INFO CARDS */
-    .info-card { background: var(--gris-clair); border-radius: 8px; padding: 1.3rem 1.5rem; margin-top: 1rem; }
+    .info-card { background: var(--gris-clair); border-radius:0; padding: 1.3rem 1.5rem; margin-top: 1rem; }
     .info-card-accent { border-left: 3px solid var(--vert-tech); }
 
     /* CTA */
@@ -137,7 +137,7 @@
     .cta-section::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--vert-tech), var(--orange-signal)); }
     .cta-section h2 { font-family: 'Montserrat', sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--blanc); margin-bottom: 0.8rem; }
     .cta-section p { color: rgba(255,255,255,0.6); margin-bottom: 1.5rem; }
-    .btn-primary { display: inline-block; padding: 0.85rem 1.8rem; background: var(--vert-tech); color: var(--blanc); border-radius: 4px; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: background 0.2s; }
+    .btn-primary { display: inline-block; padding: 0.85rem 1.8rem; background: var(--vert-tech); color: var(--blanc); border-radius:0; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: background 0.2s; }
     .btn-primary:hover { background: #068a76; }
 
     /* FOOTER */
@@ -159,7 +159,7 @@
   <style>
     .cookie-banner { position: fixed; bottom: 0; left: 0; right: 0; z-index: 200; background: var(--bleu-profond); border-top: 1px solid rgba(255,255,255,0.1); padding: 1rem 1.5rem; display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap; font-size: 0.9rem; color: rgba(255,255,255,0.7); }
     .cookie-banner a { color: var(--vert-tech); text-decoration: none; }
-    .cookie-banner button { padding: 0.5rem 1.2rem; border-radius: 5px; font-family: 'Montserrat', sans-serif; font-size: 0.85rem; font-weight: 600; cursor: pointer; border: none; }
+    .cookie-banner button { padding: 0.5rem 1.2rem; border-radius:0; font-family: 'Montserrat', sans-serif; font-size: 0.85rem; font-weight: 600; cursor: pointer; border: none; }
     .cookie-accept { background: var(--vert-tech); color: var(--blanc); }
     .cookie-refuse { background: transparent; color: rgba(255,255,255,0.5); border: 1px solid rgba(255,255,255,0.2) !important; }
   </style>
@@ -201,8 +201,7 @@
   <nav class="nav">
     <div class="nav-inner">
       <a href="/" class="nav-logo">
-        <img src="assets/icon.png" alt="Cresceo" width="44" height="44">
-        <span class="nav-logo-text">Cresceo</span>
+        <img src="/assets/logo-cresceo-blanc.png" alt="Cresceo" width="156" height="36">
       </a>
       <button class="nav-hamburger" id="hamburger" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -234,7 +233,7 @@
         <div class="qualiopi-shield" aria-hidden="true" style="background:transparent;width:auto;height:auto;border-radius:0;">
           <picture>
             <source srcset="assets/qualiopi-officiel.webp" type="image/webp">
-            <img src="assets/qualiopi-officiel.png" alt="Qualiopi processus certifié — délivrée par Certifopac. La certification qualité a été délivrée au titre de la catégorie d'action suivante : Actions de formation." style="display:block;height:200px;width:auto;background:var(--blanc);padding:0.8rem;border-radius:6px;">
+            <img src="assets/qualiopi-officiel.png" alt="Qualiopi processus certifié — délivrée par Certifopac. La certification qualité a été délivrée au titre de la catégorie d'action suivante : Actions de formation." style="display:block;height:200px;width:auto;background:var(--blanc);padding:0.8rem;border-radius:0;">
           </picture>
         </div>
         <div class="qualiopi-text">
