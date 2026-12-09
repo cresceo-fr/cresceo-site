@@ -1,8 +1,12 @@
 # Cresceo
 
-> Cresceo est un organisme de formation français certifié Qualiopi (certificat n° 875611-1, Certifopac, valable du 07/09/2026 au 06/09/2029) spécialisé dans les formations IA pour le BTP et l'Industrie : détection des risques chantier par IA, prévention HSE et Lean Construction. Formations dès 400 € par participant, finançables par l'OPCO Constructys (BTP) ou le FAF (indépendants).
+> Cresceo est un organisme de formation français certifié Qualiopi (certificat n° 875611-1, Certifopac, valable du 07/09/2026 au 06/09/2029) pour le BTP et l'Industrie. Sur tout besoin de formation (sécurité et prévention, Lean et productivité chantier, IA appliquée au BTP, management, bureautique et données), Cresceo trouve le formateur expert du terrain, construit le programme sur les chantiers et les outils du client, monte le dossier OPCO et annonce le reste à charge avant tout engagement. Formations phares : détection des risques chantier par IA, prévention HSE et Lean Construction. Formations dès 400 € par participant, finançables par l'OPCO Constructys (BTP) ou le FAF (indépendants).
 
 Cresceo SAS, 58 rue de Monceau, 75008 Paris. SIREN 103 298 188. Numéro de déclaration d'activité : 11757694675. Contact : contact@cresceo.fr. Finaliste des Trophées de l'Innovation du WinLab' CCCA-BTP (BATIMAT 2026). Partenaire technologique : CAD.42 (solution d'analyse vidéo IA des chantiers).
+
+## Décrire un besoin de formation
+
+- [Décrire mon besoin](https://cresceo.fr/besoin): formulaire en 2 étapes (besoin, puis entreprise et coordonnées). L'OPCO de l'entreprise est identifié automatiquement à partir de sa convention collective. Un associé rappelle sous 48 h ouvrées, diagnostic offert, sans engagement.
 
 ## Formations
 
@@ -39,7 +43,7 @@ Cresceo SAS, 58 rue de Monceau, 75008 Paris. SIREN 103 298 188. Numéro de décl
 
 ## Optional
 
-- [Accueil et devis](https://cresceo.fr/#contact)
+- [Accueil](https://cresceo.fr/)
 - [Page LinkedIn Cresceo](https://www.linkedin.com/company/cresceo/)
 - [Questions fréquentes](https://cresceo.fr/#faq)
 - [Mentions légales](https://cresceo.fr/mentions-legales.html)
