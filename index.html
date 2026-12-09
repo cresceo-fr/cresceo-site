@@ -56,323 +56,307 @@
 
   <!-- Schema.org -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://cresceo.fr/#organization",
+      "name": "Cresceo",
+      "legalName": "Cresceo SAS",
+      "url": "https://cresceo.fr/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cresceo.fr/assets/logo.png"
+      },
+      "image": "https://cresceo.fr/assets/logo.png",
+      "email": "contact@cresceo.fr",
+      "slogan": "La croissance par le savoir",
+      "description": "Organisme de formation certifié Qualiopi spécialisé dans les formations IA pour le BTP et l'Industrie : détection des risques chantier, prévention HSE et Lean Construction.",
+      "foundingDate": "2026-04-07",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Les Tricolores, 58 rue de Monceau",
+        "postalCode": "75008",
+        "addressLocality": "Paris",
+        "addressCountry": "FR"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "SIREN",
+          "value": "103298188"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Numéro de déclaration d'activité (NDA)",
+          "value": "11757694675"
+        }
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "France"
+      },
+      "knowsAbout": [
+        "Formation IA BTP",
+        "Intelligence artificielle appliquée au chantier",
+        "Prévention des risques BTP",
+        "HSE",
+        "Sécurité chantier",
+        "DUERP",
+        "Lean Construction",
+        "Productivité chantier"
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certification",
+        "name": "Certification Qualiopi, catégorie actions de formation",
+        "identifier": "875611-1",
+        "validFrom": "2026-09-07",
+        "expires": "2029-09-06",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Certifopac"
+        }
+      },
+      "award": "Finaliste des Trophées de l'Innovation du WinLab' CCCA-BTP (BATIMAT 2026)",
+      "member": [
+        {
+          "@id": "https://cresceo.fr/#igor-canonne"
+        },
+        {
+          "@id": "https://cresceo.fr/#julien-gardette"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/cresceo/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cresceo.fr/#website",
+      "url": "https://cresceo.fr/",
+      "name": "Cresceo",
+      "inLanguage": "fr-FR",
+      "publisher": {
+        "@id": "https://cresceo.fr/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://cresceo.fr/#igor-canonne",
+      "name": "Igor Canonne",
+      "jobTitle": "Président, expert HSE et Intelligence Artificielle",
+      "description": "Plus de 15 ans d'expérience en prévention et sécurité dans le BTP, pionnier de l'IA appliquée à la détection des risques sur chantier.",
+      "image": "https://cresceo.fr/assets/igor.jpg",
+      "worksFor": {
+        "@id": "https://cresceo.fr/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/igor-canonne"
+      ],
+      "knowsAbout": [
+        "Prévention des risques BTP",
+        "HSE",
+        "Intelligence artificielle"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://cresceo.fr/#julien-gardette",
+      "name": "Julien Gardette",
+      "jobTitle": "Expert Lean Construction et BTP",
+      "description": "Spécialiste de l'optimisation de production et du Lean Management appliqué à la construction.",
+      "image": "https://cresceo.fr/assets/julien.jpg",
+      "worksFor": {
+        "@id": "https://cresceo.fr/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/jgardette"
+      ],
+      "knowsAbout": [
+        "Lean Construction",
+        "Productivité chantier",
+        "Lean Management"
+      ]
+    },
+    {
+      "@type": "Course",
+      "@id": "https://cresceo.fr/formations.html#regard-securite",
+      "url": "https://cresceo.fr/formations.html#regard-securite",
+      "name": "Regard Sécurité",
+      "alternateName": "Formation détection des risques chantier avec l'IA",
+      "description": "Formation de 7 heures pour identifier les situations à risque sur chantier (coactivité engins-piétons, chutes, TMS) grâce à l'analyse vidéo par IA, puis prioriser les actions de prévention.",
+      "provider": {
         "@type": "EducationalOrganization",
         "@id": "https://cresceo.fr/#organization",
         "name": "Cresceo",
-        "legalName": "Cresceo SAS",
-        "url": "https://cresceo.fr/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://cresceo.fr/assets/logo.png"
-        },
-        "image": "https://cresceo.fr/assets/logo.png",
-        "email": "contact@cresceo.fr",
-        "slogan": "La croissance par le savoir",
-        "description": "Organisme de formation certifié Qualiopi spécialisé dans les formations IA pour le BTP et l'Industrie : détection des risques chantier, prévention HSE et Lean Construction.",
-        "foundingDate": "2026-04-07",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Les Tricolores, 58 rue de Monceau",
-          "postalCode": "75008",
-          "addressLocality": "Paris",
-          "addressCountry": "FR"
-        },
-        "identifier": [
-          {
-            "@type": "PropertyValue",
-            "propertyID": "SIREN",
-            "value": "103298188"
-          },
-          {
-            "@type": "PropertyValue",
-            "propertyID": "Numéro de déclaration d'activité (NDA)",
-            "value": "11757694675"
-          }
-        ],
-        "areaServed": {
-          "@type": "Country",
-          "name": "France"
-        },
-        "knowsAbout": [
-          "Formation IA BTP",
-          "Intelligence artificielle appliquée au chantier",
-          "Prévention des risques BTP",
-          "HSE",
-          "Sécurité chantier",
-          "DUERP",
-          "Lean Construction",
-          "Productivité chantier"
-        ],
-        "hasCredential": {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "certification",
-          "name": "Certification Qualiopi, catégorie actions de formation",
-          "identifier": "875611-1",
-          "validFrom": "2026-09-07",
-          "expires": "2029-09-06",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "Certifopac"
-          }
-        },
-        "award": "Finaliste des Trophées de l'Innovation du WinLab' CCCA-BTP (BATIMAT 2026)",
-        "member": [
-          {
-            "@id": "https://cresceo.fr/#igor-canonne"
-          },
-          {
-            "@id": "https://cresceo.fr/#julien-gardette"
-          }
-        ],
-        "sameAs": [
-          "https://www.linkedin.com/company/cresceo/"
-        ]
+        "url": "https://cresceo.fr/"
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://cresceo.fr/#website",
-        "url": "https://cresceo.fr/",
-        "name": "Cresceo",
-        "inLanguage": "fr-FR",
-        "publisher": {
-          "@id": "https://cresceo.fr/#organization"
-        }
+      "inLanguage": "fr",
+      "educationalLevel": "Professionnel",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Conducteurs de travaux, chefs de chantier, préventeurs HSE"
       },
-      {
-        "@type": "Person",
-        "@id": "https://cresceo.fr/#igor-canonne",
-        "name": "Igor Canonne",
-        "jobTitle": "Président, expert HSE et Intelligence Artificielle",
-        "description": "Plus de 15 ans d'expérience en prévention et sécurité dans le BTP, pionnier de l'IA appliquée à la détection des risques sur chantier.",
-        "image": "https://cresceo.fr/assets/igor.jpg",
-        "worksFor": {
-          "@id": "https://cresceo.fr/#organization"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/in/igor-canonne"
-        ],
-        "knowsAbout": [
-          "Prévention des risques BTP",
-          "HSE",
-          "Intelligence artificielle"
-        ]
+      "coursePrerequisites": "Aucun",
+      "teaches": [
+        "Détection des risques chantier",
+        "Lecture de rapports d'analyse IA",
+        "Priorisation des actions de prévention"
+      ],
+      "timeRequired": "PT7H",
+      "offers": {
+        "@type": "Offer",
+        "category": "Paid",
+        "price": "400",
+        "priceCurrency": "EUR",
+        "description": "Par participant, financement OPCO possible"
       },
-      {
-        "@type": "Person",
-        "@id": "https://cresceo.fr/#julien-gardette",
-        "name": "Julien Gardette",
-        "jobTitle": "Expert Lean Construction et BTP",
-        "description": "Spécialiste de l'optimisation de production et du Lean Management appliqué à la construction.",
-        "image": "https://cresceo.fr/assets/julien.jpg",
-        "worksFor": {
-          "@id": "https://cresceo.fr/#organization"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/in/jgardette"
-        ],
-        "knowsAbout": [
-          "Lean Construction",
-          "Productivité chantier",
-          "Lean Management"
-        ]
-      },
-      {
-        "@type": "Course",
-        "@id": "https://cresceo.fr/formations.html#regard-securite",
-        "url": "https://cresceo.fr/formations.html#regard-securite",
-        "name": "Regard Sécurité",
-        "alternateName": "Formation détection des risques chantier avec l'IA",
-        "description": "Formation de 7 heures pour identifier les situations à risque sur chantier (coactivité engins-piétons, chutes, TMS) grâce à l'analyse vidéo par IA, puis prioriser les actions de prévention.",
-        "provider": {
-          "@type": "EducationalOrganization",
-          "@id": "https://cresceo.fr/#organization",
-          "name": "Cresceo",
-          "url": "https://cresceo.fr/"
-        },
-        "inLanguage": "fr",
-        "educationalLevel": "Professionnel",
-        "audience": {
-          "@type": "Audience",
-          "audienceType": "Conducteurs de travaux, chefs de chantier, préventeurs HSE"
-        },
-        "coursePrerequisites": "Aucun",
-        "teaches": [
-          "Détection des risques chantier",
-          "Lecture de rapports d'analyse IA",
-          "Priorisation des actions de prévention"
-        ],
-        "timeRequired": "PT7H",
-        "offers": {
-          "@type": "Offer",
-          "category": "Paid",
-          "price": "400",
-          "priceCurrency": "EUR",
-          "description": "Par participant, financement OPCO possible"
-        },
-        "hasCourseInstance": {
-          "@type": "CourseInstance",
-          "courseMode": "Blended",
-          "courseWorkload": "PT7H"
-        }
-      },
-      {
-        "@type": "Course",
-        "@id": "https://cresceo.fr/formations.html#prevention",
-        "url": "https://cresceo.fr/formations.html#prevention",
-        "name": "Piloter la Prévention avec l'IA",
-        "alternateName": "Formation prévention des risques BTP avec l'IA",
-        "description": "Parcours de 4 semaines (4 x 1 h) pour utiliser l'IA afin d'identifier les risques invisibles, piloter les indicateurs sécurité et animer la prévention sur chantier.",
-        "provider": {
-          "@type": "EducationalOrganization",
-          "@id": "https://cresceo.fr/#organization",
-          "name": "Cresceo",
-          "url": "https://cresceo.fr/"
-        },
-        "inLanguage": "fr",
-        "educationalLevel": "Professionnel",
-        "audience": {
-          "@type": "Audience",
-          "audienceType": "Conducteurs de travaux, chefs de chantier, préventeurs, directeurs de travaux"
-        },
-        "coursePrerequisites": "Être responsable d'un chantier actif",
-        "teaches": [
-          "Pilotage des indicateurs sécurité",
-          "Animation de quarts d'heure sécurité",
-          "Prévention des risques BTP"
-        ],
-        "timeRequired": "PT4H",
-        "offers": {
-          "@type": "Offer",
-          "category": "Paid",
-          "price": "400",
-          "priceCurrency": "EUR",
-          "description": "À partir de, HT par participant, financement OPCO possible"
-        },
-        "hasCourseInstance": {
-          "@type": "CourseInstance",
-          "courseMode": "Blended",
-          "courseWorkload": "PT4H",
-          "courseSchedule": {
-            "@type": "Schedule",
-            "duration": "PT1H",
-            "repeatFrequency": "P1W",
-            "repeatCount": 4
-          }
-        }
-      },
-      {
-        "@type": "Course",
-        "@id": "https://cresceo.fr/formations.html#lean",
-        "url": "https://cresceo.fr/formations.html#lean",
-        "name": "Piloter la Productivité avec l'IA",
-        "alternateName": "Formation Lean Construction avec l'IA",
-        "description": "Parcours Lean Construction de 4 semaines (4 x 1 h) : identifier les gaspillages et temps morts, piloter les indicateurs de production et animer la performance chantier grâce à l'IA.",
-        "provider": {
-          "@type": "EducationalOrganization",
-          "@id": "https://cresceo.fr/#organization",
-          "name": "Cresceo",
-          "url": "https://cresceo.fr/"
-        },
-        "inLanguage": "fr",
-        "educationalLevel": "Professionnel",
-        "audience": {
-          "@type": "Audience",
-          "audienceType": "Conducteurs de travaux, directeurs de travaux, chefs de chantier, responsables méthodes"
-        },
-        "coursePrerequisites": "Être responsable d'un chantier actif",
-        "teaches": [
-          "Lean Construction",
-          "Productivité chantier",
-          "Tableaux de bord de production"
-        ],
-        "timeRequired": "PT4H",
-        "offers": {
-          "@type": "Offer",
-          "category": "Paid",
-          "price": "400",
-          "priceCurrency": "EUR",
-          "description": "À partir de, HT par participant, financement OPCO possible"
-        },
-        "hasCourseInstance": {
-          "@type": "CourseInstance",
-          "courseMode": "Online",
-          "courseWorkload": "PT4H",
-          "courseSchedule": {
-            "@type": "Schedule",
-            "duration": "PT1H",
-            "repeatFrequency": "P1W",
-            "repeatCount": 4
-          }
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://cresceo.fr/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Cresceo est-il un organisme de formation certifié Qualiopi ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Oui. Cresceo est certifié Qualiopi au titre des actions de formation (certificat n° 875611-1 délivré par Certifopac, valable du 07/09/2026 au 06/09/2029). L'organisme est enregistré sous le numéro de déclaration d'activité 11757694675."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Quelles formations IA proposez-vous pour le BTP ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "3 formations : Regard Sécurité (7 h, détection des risques chantier par analyse vidéo IA), Piloter la Prévention avec l'IA (4 semaines, 4 x 1 h) et Piloter la Productivité avec l'IA, un parcours Lean Construction (4 semaines, 4 x 1 h). Un accompagnement personnalisé est aussi proposé après la formation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Combien coûte une formation et peut-elle être financée ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Les formations démarrent à 400 € par participant. Elles sont éligibles à une prise en charge par votre OPCO (Constructys pour le BTP) ou par le FAF pour les indépendants, dans la limite de leurs plafonds horaires. Demandez-nous une estimation de votre reste à charge."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "À qui s'adressent les formations ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "À l'encadrement de chantier du BTP et de l'Industrie : conducteurs et directeurs de travaux, chefs de chantier, préventeurs HSE, responsables méthodes. Regard Sécurité ne demande aucun prérequis."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Comment se déroule une formation ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "En format hybride : classes virtuelles et mission sur vos propres chantiers. Un smartphone suffit pour filmer une visite, la vidéo est analysée par l'IA puis débriefée avec un formateur expert."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "L'utilisation de l'IA sur chantier respecte-t-elle le RGPD ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Oui. Le cadre RGPD et le floutage des images sont traités dès la première séquence de formation, et les vidéos sont déposées sur une plateforme sécurisée."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Quel est le délai d'accès ?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Inscription 10 jours avant la session pour Regard Sécurité, 2 à 4 semaines pour les parcours Piloter la Prévention et Piloter la Productivité."
-            }
-          }
-        ]
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "Blended",
+        "courseWorkload": "PT7H"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Course",
+      "@id": "https://cresceo.fr/formations.html#prevention",
+      "url": "https://cresceo.fr/formations.html#prevention",
+      "name": "Piloter la Prévention avec l'IA",
+      "alternateName": "Formation prévention des risques BTP avec l'IA",
+      "description": "Parcours de 4 semaines (4 x 1 h) pour utiliser l'IA afin d'identifier les risques invisibles, piloter les indicateurs sécurité et animer la prévention sur chantier.",
+      "provider": {
+        "@type": "EducationalOrganization",
+        "@id": "https://cresceo.fr/#organization",
+        "name": "Cresceo",
+        "url": "https://cresceo.fr/"
+      },
+      "inLanguage": "fr",
+      "educationalLevel": "Professionnel",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Conducteurs de travaux, chefs de chantier, préventeurs, directeurs de travaux"
+      },
+      "coursePrerequisites": "Être responsable d'un chantier actif",
+      "teaches": [
+        "Pilotage des indicateurs sécurité",
+        "Animation de quarts d'heure sécurité",
+        "Prévention des risques BTP"
+      ],
+      "timeRequired": "PT4H",
+      "offers": {
+        "@type": "Offer",
+        "category": "Paid",
+        "price": "400",
+        "priceCurrency": "EUR",
+        "description": "À partir de, HT par participant, financement OPCO possible"
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "Blended",
+        "courseWorkload": "PT4H",
+        "courseSchedule": {
+          "@type": "Schedule",
+          "duration": "PT1H",
+          "repeatFrequency": "P1W",
+          "repeatCount": 4
+        }
+      }
+    },
+    {
+      "@type": "Course",
+      "@id": "https://cresceo.fr/formations.html#lean",
+      "url": "https://cresceo.fr/formations.html#lean",
+      "name": "Piloter la Productivité avec l'IA",
+      "alternateName": "Formation Lean Construction avec l'IA",
+      "description": "Parcours Lean Construction de 4 semaines (4 x 1 h) : identifier les gaspillages et temps morts, piloter les indicateurs de production et animer la performance chantier grâce à l'IA.",
+      "provider": {
+        "@type": "EducationalOrganization",
+        "@id": "https://cresceo.fr/#organization",
+        "name": "Cresceo",
+        "url": "https://cresceo.fr/"
+      },
+      "inLanguage": "fr",
+      "educationalLevel": "Professionnel",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Conducteurs de travaux, directeurs de travaux, chefs de chantier, responsables méthodes"
+      },
+      "coursePrerequisites": "Être responsable d'un chantier actif",
+      "teaches": [
+        "Lean Construction",
+        "Productivité chantier",
+        "Tableaux de bord de production"
+      ],
+      "timeRequired": "PT4H",
+      "offers": {
+        "@type": "Offer",
+        "category": "Paid",
+        "price": "400",
+        "priceCurrency": "EUR",
+        "description": "À partir de, HT par participant, financement OPCO possible"
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "Online",
+        "courseWorkload": "PT4H",
+        "courseSchedule": {
+          "@type": "Schedule",
+          "duration": "PT1H",
+          "repeatFrequency": "P1W",
+          "repeatCount": 4
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cresceo.fr/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Cresceo est-il un organisme de formation certifié Qualiopi ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Cresceo est certifié Qualiopi au titre des actions de formation (certificat n° 875611-1 délivré par Certifopac, valable du 07/09/2026 au 06/09/2029). L'organisme est enregistré sous le numéro de déclaration d'activité 11757694675."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelles formations IA proposez-vous pour le BTP ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "3 formations : Regard Sécurité (7 h, détection des risques chantier par analyse vidéo IA), Piloter la Prévention avec l'IA (4 semaines, 4 x 1 h) et Piloter la Productivité avec l'IA, un parcours Lean Construction (4 semaines, 4 x 1 h). Un accompagnement personnalisé est aussi proposé après la formation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien coûte une formation et peut-elle être financée ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les formations démarrent à 400 € par participant. Elles sont éligibles à une prise en charge par votre OPCO (Constructys pour le BTP) ou par le FAF pour les indépendants, dans la limite de leurs plafonds horaires. Demandez-nous une estimation de votre reste à charge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L'utilisation de l'IA sur chantier respecte-t-elle le RGPD ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le cadre RGPD et le floutage des images sont traités dès la première séquence de formation, et les vidéos sont déposées sur une plateforme sécurisée."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel est le délai d'accès ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Inscription 10 jours avant la session pour Regard Sécurité, 2 à 4 semaines pour les parcours Piloter la Prévention et Piloter la Productivité."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="stylesheet" href="assets/css/home.css">
@@ -403,7 +387,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="formations.html">Formations</a></li>
         <li><a href="qualite.html">Qualité</a></li>
-        <li><a href="#pourquoi">Pourquoi Cresceo</a></li>
+        <li><a href="#methode">Méthode</a></li>
         <li><a href="#experts">Experts</a></li>
         <li><a href="/blog/">Blog</a></li>
         <li><a href="/besoin" class="nav-cta">Décrire mon besoin</a></li>
@@ -413,686 +397,146 @@
 
   <!-- ==================== SECTION NAV ==================== -->
   <div class="section-nav" id="sectionNav">
-    <a href="#prevention" class="section-nav-link section-nav-link--hse">Prévention</a>
-    <a href="#productivite" class="section-nav-link section-nav-link--lean">Productivité</a>
+    <a href="#portes" class="section-nav-link section-nav-link--hse">Besoins</a>
+    <a href="#ia-en-action" class="section-nav-link section-nav-link--lean">L'IA en action</a>
     <a href="#experts" class="section-nav-link">Experts</a>
     <a href="/besoin" class="section-nav-link section-nav-link--cta">Mon besoin</a>
   </div>
 
   <main>
-  <!-- ==================== HERO ==================== -->
-  <section class="hero" id="hero">
-    <div class="hero-bg">
-      <div class="hero-line hero-line-1"></div>
-      <div class="hero-line hero-line-2"></div>
-      <div class="hero-line hero-line-3"></div>
-      <div class="hero-accent"></div>
-      <div class="hero-accent-2"></div>
-    </div>
-
-    <div class="hero-inner">
-      <p class="hero-baseline">Organisme de formation certifié Qualiopi &mdash; HSE, Lean et IA pour les professionnels du BTP et de l'Industrie</p>
-      <h1 class="hero-h1">Formations <span>Prévention</span> et <span class="orange">Productivité</span> BTP grâce à l'IA</h1>
-
-      <div class="hero-pillars">
-        <a href="#prevention" class="hero-pillar-card hero-pillar-card--hse" id="heroPillarHse">
-          <span class="hero-pillar-emoji">&#x1F7E2;</span>
-          <h2 class="hero-pillar-title">Prévention &amp; HSE</h2>
-          <p class="hero-pillar-subtitle">Maîtrisez vos risques sur chantier grâce à l'IA</p>
-          <div class="hero-pillar-stats">
-            <div class="hero-pillar-stat-item">
-              <span class="hero-pillar-stat">&times;3</span>
-              <span class="hero-pillar-stat-label">capacité de détection</span>
-            </div>
-            <div class="hero-pillar-stat-item">
-              <span class="hero-pillar-stat">1/min</span>
-              <span class="hero-pillar-stat-label">risque détecté par l'IA</span>
-            </div>
-            <div class="hero-pillar-stat-item">
-              <span class="hero-pillar-stat">+15 ans</span>
-              <span class="hero-pillar-stat-label">expertise terrain</span>
-            </div>
-          </div>
-        </a>
-
-        <a href="#productivite" class="hero-pillar-card hero-pillar-card--lean" id="heroPillarLean">
-          <span class="hero-pillar-emoji">&#x1F7E0;</span>
-          <h2 class="hero-pillar-title">Productivité &amp; Lean</h2>
-          <p class="hero-pillar-subtitle">Mesurez et optimisez la productivité de vos chantiers grâce à l'IA</p>
-          <div class="hero-pillar-stats">
-            <div class="hero-pillar-stat-item">
-              <span class="hero-pillar-stat">&times;2</span>
-              <span class="hero-pillar-stat-label">identification des gaspillages</span>
-            </div>
-            <div class="hero-pillar-stat-item">
-              <span class="hero-pillar-stat">Temps réel</span>
-              <span class="hero-pillar-stat-label">données de production</span>
-            </div>
-            <div class="hero-pillar-stat-item">
-              <span class="hero-pillar-stat">+20 ans</span>
-              <span class="hero-pillar-stat-label">expertise BTP</span>
-            </div>
-          </div>
-        </a>
+  <!-- ==================== ACCUEIL V2 : tout mène au parcours « Décrire mon besoin » ==================== -->
+  <section class="hv2" id="hero">
+    <svg class="hv2-trame" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g stroke="#079b85" stroke-opacity=".2" fill="none"><path d="M0 90H1440M0 690H1440M110 0V760M1240 0V760M1330 0V760"/><path d="M940 760L1440 260M1030 760L1440 350"/></g>
+      <g fill="#079b85"><circle cx="1330" cy="90" r="4"/><circle cx="1240" cy="690" r="4"/><circle cx="110" cy="90" r="4"/></g>
+      <path d="M1240 110L1350 0H1410L1300 110Z" fill="#f9a937"/>
+      <path d="M1290 160L1440 10V60L1340 160Z" fill="#079b85"/>
+      <g class="hv2-loin"><path d="M0 760V680L76 604V680Z" fill="#079b85"/><path d="M0 584L36 548V500L0 536Z" fill="#f9a937"/></g>
+    </svg>
+    <div class="hv2-in">
+      <div>
+        <p class="hv2-badge">Formations BTP et industrie certifiées Qualiopi : sécurité, Lean, IA, management</p>
+        <h1>Le bon expert terrain pour former vos équipes, <span>trouvé pour vous.</span></h1>
+        <p class="hv2-lead">Vous nous dites votre besoin. Nous trouvons le formateur du BTP ou de l'industrie qui le traite, et il construit le programme <b>sur vos chantiers et vos outils</b>. Nous montons le dossier OPCO et <b>vous disons ce qui reste à votre charge avant que vous signiez.</b></p>
+        <ul class="hv2-reas"><li>Rappel sous 48 h</li><li>Diagnostic offert</li><li>Sans engagement</li></ul>
       </div>
-
-      <p class="hero-common-subtitle">En 3 visites, vos équipes développent des compétences durables — et deviennent autonomes.</p>
-
-      <div class="hero-ctas">
-        <a href="/besoin" class="btn btn-primary">Décrire mon besoin</a>
-        <a href="#formations" class="btn btn-outline">Voir les programmes</a>
-      </div>
-
+      <div class="pb-card" data-parcours></div>
     </div>
   </section>
 
-  <!-- ==================== ILS NOUS FONT CONFIANCE ==================== -->
-  <section class="cr-trust" id="confiance" aria-label="Ils nous font confiance">
-    <div class="cr-trust-inner">
-      <div class="cr-trust-header">
-        <h2>Ils nous font confiance</h2>
-        <p>Nos premières sessions sont évaluées, nos formations sont sur le terrain et nos partenaires technologiques nous accompagnent dans le déploiement.</p>
-      </div>
-
-      <div class="cr-trust-grid">
-        <div class="cr-trust-stats">
-          <div class="cr-stat-card">
-            <div class="cr-stat-value">100%</div>
-            <div class="cr-stat-label">Satisfaction</div>
-            <div class="cr-stat-sub">87,5% Très satisfait</div>
-          </div>
-          <div class="cr-stat-card">
-            <div class="cr-stat-value">9,6/10</div>
-            <div class="cr-stat-label">Recommandation</div>
-          </div>
-          <div class="cr-stat-card">
-            <div class="cr-stat-value">100%</div>
-            <div class="cr-stat-label">Acquis &amp; QCM</div>
-            <div class="cr-stat-sub">Évaluation sommative</div>
-          </div>
-          <div class="cr-stat-card">
-            <div class="cr-stat-value">8/8</div>
-            <div class="cr-stat-label">Sessions évaluées</div>
-            <div class="cr-stat-sub">Données 2026</div>
-          </div>
-        </div>
-
-        <div class="cr-trust-partners">
-          <a href="https://www.cad42.com" target="_blank" rel="noopener noreferrer" class="cr-partner-card" style="text-decoration:none;color:inherit;background:#0e1c2b;">
-            <div class="cr-partner-logo" style="background:transparent;padding:0;">
-              <img src="assets/Logo_Cad42_Cad_Blanc.webp" alt="Logo CAD.42" style="display:block;width:88px;height:auto;">
-            </div>
-            <div class="cr-partner-text" style="color:rgba(255,255,255,0.85);">
-              <strong style="color:var(--blanc);">Partenaire technologique</strong>
-              CAD.42 est l'un de nos partenaires technologiques, éditeur d'une plateforme IA pour la prévention des risques terrain, la coordination des opérations et la performance des équipements sur les chantiers BTP et industriels.
-            </div>
-          </a>
-
-          <a href="#contact" class="cr-partner-card cr-partner-card--placeholder" style="text-decoration:none;color:inherit;">
-            <div class="cr-partner-logo" style="font-size:0.7rem;">VOTRE<br>LOGO</div>
-            <div class="cr-partner-text">
-              <strong>Vous serez peut-être le prochain</strong>
-              Échanger sur vos enjeux de prévention ou de productivité : nos équipes vous répondent sous 24 h.
-            </div>
-          </a>
-        </div>
-      </div>
-
-      <p style="text-align:center;margin-top:1.5rem;color:#a0aec0;font-size:0.78rem;">
-        Indicateurs consolidés à l'issue de chaque session &mdash; détail sur <a href="qualite.html" style="color:var(--vert-tech);">notre page qualité</a>.
-      </p>
+  <!-- Preuves : satisfaction, distinction, presse, partenaire -->
+  <section class="hv2-proofs" id="confiance" aria-label="Ils nous font confiance">
+    <div class="hv2-pin">
+      <div class="hv2-kpi"><b>9,6/10</b><span>recommandation</span></div>
+      <div class="hv2-kpi"><b>100 %</b><span>de participants satisfaits</span></div>
+      <div class="hv2-kpi"><b>8/8</b><span>sessions évaluées en 2026</span></div>
+      <a class="hv2-logo" href="https://www.ccca-btp.fr/" rel="noopener"><img src="assets/press/ccca-btp-logo.svg" alt="CCCA-BTP" width="96" height="40" loading="lazy"><span>Finaliste des Trophées WinLab' 2026</span></a>
+      <a class="hv2-kpi hv2-kpi--lien" href="qualite.html"><b>Qualiopi</b><span>certificat n° 875611-1</span></a>
+      <div class="hv2-logo"><img src="assets/Logo_Cad42_Cad_Blanc.webp" alt="CAD.42" width="96" height="40" loading="lazy"><span>Partenaire technologique</span></div>
     </div>
+    <p class="hv2-note">Indicateurs consolidés sur 8 sessions en 2026. Détail sur <a href="qualite.html">notre page qualité</a>.</p>
   </section>
 
-  <!-- ==================== PRESSE & DISTINCTIONS ==================== -->
-  <section class="cr-press" id="presse" aria-label="Presse et distinctions">
-    <div class="cr-press-inner">
-      <div class="cr-press-header">
-        <span class="cr-press-tag">Ils en parlent</span>
-        <h2>Presse &amp; distinctions</h2>
-        <p>Cresceo dans les médias et parmi les projets remarqués de l'innovation dans le BTP.</p>
-      </div>
-
-      <div class="cr-press-grid">
-        <a class="cr-press-card cr-press-card--distinction"
-           href="https://winlab.agorize.com/fr/challenges/trophees-de-l-innovation-du-winlab-2026"
-           target="_blank" rel="noopener noreferrer">
-          <div class="cr-press-eyebrow">Distinction</div>
-          <img class="cr-press-logo" src="assets/press/ccca-btp-logo.svg" alt="Logo CCCA-BTP" width="174" height="30" loading="lazy">
-          <h3>Finaliste des Trophées de l'Innovation du WinLab'</h3>
-          <p class="cr-press-meta">CCCA-BTP &middot; BATIMAT 2026, Paris Expo Porte de Versailles (28 septembre au 1er octobre). Pitch sur le stand WinLab' et cérémonie le 30 septembre.</p>
-          <span class="cr-press-link">Découvrir les Trophées</span>
-        </a>
-
-        <a class="cr-press-card"
-           href="https://batinfo.com/actualite/cad-42-et-cresceo-sassocient-pour-accelerer-la-formation-a-la-securite-et-a-la-productivite-sur-chantier-grace-a-lia_36509"
-           target="_blank" rel="noopener noreferrer">
-          <div class="cr-press-eyebrow">Presse</div>
-          <img class="cr-press-logo" src="assets/press/batinfo-logo.svg" alt="Logo Batinfo" width="132" height="30" loading="lazy">
-          <h3>CAD.42 et Cresceo s'associent pour la sécurité et la productivité sur chantier</h3>
-          <p class="cr-press-meta">Batinfo &middot; septembre 2026. Un partenariat entre l'expertise formation de Cresceo et la plateforme IA de CAD.42.</p>
-          <span class="cr-press-link">Lire l'article</span>
-        </a>
+  <!-- Les 6 portes d'entrée : chacune ouvre le parcours avec le besoin coché -->
+  <section class="hv2-band" id="portes">
+    <div class="hv2-w">
+      <h2>Six portes d'entrée, toujours un programme construit sur vos cas réels</h2>
+      <div class="hv2-tiles">
+        <article class="hv2-tile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 8 0 0 1 16 0"/><path d="M3 15h18v3H3z"/><path d="M12 7v4"/></svg>
+          <h3>Sécurité et prévention</h3>
+          <p>Accueil sécurité, chasse aux risques, culture prévention, DUERP. Regard Sécurité : vos équipes détectent 3 fois plus de risques.</p>
+          <div class="hv2-act"><a href="/besoin#secu">Décrire ce besoin &rarr;</a><a class="hv2-more" href="formation-prevention-risques-chantier-ia.html">Voir les formations</a></div>
+        </article>
+        <article class="hv2-tile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>
+          <h3>Lean et productivité chantier</h3>
+          <p>Flux, gaspillages, cycles de grue, planning réel : piloter la production à partir des données du chantier.</p>
+          <div class="hv2-act"><a href="/besoin#lean">Décrire ce besoin &rarr;</a><a class="hv2-more" href="formation-lean-construction-ia.html">Voir la formation</a></div>
+        </article>
+        <article class="hv2-tile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 12h4"/></svg>
+          <h3>IA appliquée au BTP</h3>
+          <p>Copilot, assistants IA, analyse vidéo et données de chantier, sur vos propres documents et vos outils.</p>
+          <div class="hv2-act"><a href="/besoin#ia">Décrire ce besoin &rarr;</a><a class="hv2-more" href="formation-ia-btp.html">Voir les formations</a></div>
+        </article>
+        <article class="hv2-tile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 19a5.5 5.5 0 0 1 11 0M13.5 19a4 4 0 0 1 8 0"/></svg>
+          <h3>Management et encadrement</h3>
+          <p>Posture managériale, chefs d'équipe, animation sécurité, conduite du changement sur chantier.</p>
+          <div class="hv2-act"><a href="/besoin#mgt">Décrire ce besoin &rarr;</a></div>
+        </article>
+        <article class="hv2-tile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 9h18M9 9v11M15 9v11"/></svg>
+          <h3>Bureautique et données</h3>
+          <p>Excel, Word, PowerPoint, tableaux de bord : sur vos fichiers, au niveau de chacun.</p>
+          <div class="hv2-act"><a href="/besoin#data">Décrire ce besoin &rarr;</a></div>
+        </article>
+        <article class="hv2-tile hv2-tile--autre">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+          <h3>Autre besoin</h3>
+          <p>Un sujet qui n'est pas dans la liste ? Dites-le en une phrase : nous trouvons l'expert.</p>
+          <div class="hv2-act"><a href="/besoin#autre">Décrire ce besoin &rarr;</a></div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ==================== PERSONAS HSE ==================== -->
-  <section class="section" id="prevention" style="background: linear-gradient(180deg, rgba(7,155,133,0.03) 0%, var(--blanc) 100%);">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag">Prévention &amp; HSE</span>
-        <h2 class="section-title">Prévention des risques chantier : vos enjeux sécurité</h2>
-        <p class="section-subtitle">Quel que soit votre rôle sur le chantier, nos formations s'adaptent à vos problématiques quotidiennes.</p>
-      </div>
-
-      <div class="personas-grid">
-        <div class="persona-card">
-          <div>
-            <p class="persona-situation">Vous encadrez des équipes sur chantier</p>
-            <p class="persona-solution">Développez votre regard sécurité et celui de vos équipes. En 3 visites, triplez votre capacité à identifier les risques sur le terrain.<br>Également adapté aux élus CSE.</p>
-          </div>
-        </div>
-
-        <div class="persona-card">
-          <div>
-            <p class="persona-situation">Vous intégrez de nouveaux collaborateurs ou du personnel intérimaire</p>
-            <p class="persona-solution">Formez vos salariés et intérimaires à détecter les situations dangereuses dès leur arrivée. Formation renforcée obligatoire pour les CDD/intérimaires (art. L4154-2). Rapports visuels, pas besoin de savoir lire.</p>
-          </div>
-        </div>
-
-        <div class="persona-card">
-          <div>
-            <p class="persona-situation">Vous réalisez des accueils sécurité chantier</p>
-            <p class="persona-solution">Externalisez vos accueils sécurité et faites-les financer. À partir de 75 € HT par accueil (min. 20 participants). Vos équipes montent en compétence dès le premier jour.</p>
-          </div>
-        </div>
-
-        <div class="persona-card">
-          <div>
-            <p class="persona-situation">Vous devez mettre à jour votre DUERP</p>
-            <p class="persona-solution">Utilisez l'IA pour actualiser votre analyse de risques à partir de données terrain réelles. Conforme RGPD, avec floutage automatique des personnes.</p>
-          </div>
-        </div>
+  <!-- L'IA en action : la preuve visuelle -->
+  <section class="hv2-band hv2-alt" id="ia-en-action">
+    <div class="hv2-w">
+      <h2>Ce que l'IA voit et mesure sur vos chantiers</h2>
+      <p class="hv2-intro">L'œil humain s'habitue aux risques et aux temps morts. L'IA, jamais. Vos équipes apprennent à voir ce qu'elle repère, puis deviennent autonomes.</p>
+      <div class="hv2-gal">
+        <figure><picture><source srcset="assets/ia/safety-pieton-engin.webp" type="image/webp"><img src="assets/ia/safety-pieton-engin.jpg" alt="Détection IA d'une situation piéton à proximité d'un engin de chantier" loading="lazy" width="640" height="400"></picture><figcaption>Prévention : piéton à proximité d'un engin</figcaption></figure>
+        <figure><picture><source srcset="assets/ia/safety-coactivite-tranchee.webp" type="image/webp"><img src="assets/ia/safety-coactivite-tranchee.jpg" alt="Détection IA d'une coactivité dans une tranchée avec engin de levage" loading="lazy" width="640" height="400"></picture><figcaption>Prévention : coactivité en tranchée</figcaption></figure>
+        <figure><picture><source srcset="assets/ia-prod/prod-chronoanalyse.webp" type="image/webp"><img src="assets/ia-prod/prod-chronoanalyse.jpg" alt="Chronoanalyse IA d'un cycle de grue avec détection automatique des séquences" loading="lazy" width="640" height="400"></picture><figcaption>Productivité : chronoanalyse des cycles de grue</figcaption></figure>
+        <figure><picture><source srcset="assets/ia-prod/prod-dashboard.webp" type="image/webp"><img src="assets/ia-prod/prod-dashboard.jpg" alt="Tableau de bord productivité chantier avec indicateurs grue, béton et ouvrages" loading="lazy" width="640" height="400"></picture><figcaption>Productivité : tableau de bord du chantier</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <!-- ==================== L'IA EN ACTION ==================== -->
-  <section class="section section--alt" id="ia-en-action" style="padding-top:3rem;padding-bottom:3rem;">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag">L'IA en action</span>
-        <h2 class="section-title">Voyez ce que l'IA voit sur vos chantiers</h2>
-        <p class="section-subtitle">En 3 visites, vos équipes apprennent à détecter ce que l'IA repère &mdash; et deviennent autonomes. Voici quelques détections réelles, sur chantiers.</p>
-      </div>
-
-      <div class="ia-gallery">
-        <figure class="ia-gallery-item">
-          <picture>
-            <source srcset="assets/ia/safety-coactivite-route.webp" type="image/webp">
-            <img src="assets/ia/safety-coactivite-route.jpg" alt="Détection IA d'une coactivité engins et piétons sur chantier en voirie" loading="lazy" width="768" height="512">
-          </picture>
-          <figcaption>Coactivité &mdash; chantier en voirie</figcaption>
-        </figure>
-        <figure class="ia-gallery-item">
-          <picture>
-            <source srcset="assets/ia/safety-coactivite-engin.webp" type="image/webp">
-            <img src="assets/ia/safety-coactivite-engin.jpg" alt="Détection IA d'une coactivité engin et opérateur près d'une tranchée" loading="lazy" width="768" height="512">
-          </picture>
-          <figcaption>Coactivité &mdash; engin de terrassement</figcaption>
-        </figure>
-        <figure class="ia-gallery-item">
-          <picture>
-            <source srcset="assets/ia/safety-coactivite-tranchee.webp" type="image/webp">
-            <img src="assets/ia/safety-coactivite-tranchee.jpg" alt="Détection IA d'une coactivité dans une tranchée avec engin de levage" loading="lazy" width="768" height="512">
-          </picture>
-          <figcaption>Coactivité &mdash; pose en tranchée</figcaption>
-        </figure>
-        <figure class="ia-gallery-item">
-          <picture>
-            <source srcset="assets/ia/safety-pieton-engin.webp" type="image/webp">
-            <img src="assets/ia/safety-pieton-engin.jpg" alt="Détection IA d'une situation piéton à proximité d'un engin de chantier" loading="lazy" width="768" height="512">
-          </picture>
-          <figcaption>Piéton à proximité d'un engin</figcaption>
-        </figure>
-      </div>
-
-      <div class="ia-vision">
-        <div class="ia-vision-text">
-          <p><strong>De la vision humaine à la vision IA.</strong> L'effet tunnel fait que l'œil humain s'habitue aux risques quotidiens et finit par ne plus les voir. L'IA, elle, ne s'habitue jamais.</p>
-          <p>Notre formation Regard Sécurité utilise cette différence comme outil pédagogique : on capte la réalité du chantier, on confronte la vision humaine à la vision IA, et on construit ensemble un plan d'actions concret.</p>
-          <a href="#formations" class="btn btn-primary" style="margin-top:1rem;">Découvrir la formation Regard Sécurité &rarr;</a>
-        </div>
-        <div class="ia-vision-note">
-          <p style="font-size:0.8rem;color:rgba(74,85,104,0.7);">Toutes les vidéos analysées par l'IA respectent le RGPD : floutage automatique des personnes, hébergement sécurisé, suppression à l'issue de la formation. <a href="qualite.html#rgpd" style="color:var(--vert-tech);">Voir notre conformité &rarr;</a></p>
-        </div>
+  <!-- Méthode -->
+  <section class="hv2-band" id="methode">
+    <div class="hv2-w">
+      <h2>Comment ça se passe</h2>
+      <div class="hv2-steps">
+        <div><b>1</b><h3>Diagnostic offert</h3><p>30 minutes au téléphone avec un associé : votre besoin, vos équipes, vos contraintes de chantier. Vous repartez avec votre reste à charge.</p></div>
+        <div><b>2</b><h3>Le bon expert, un programme sur mesure</h3><p>Nous mobilisons le formateur qui connaît votre métier. Il bâtit le programme sur vos documents, vos chantiers, vos outils.</p></div>
+        <div><b>3</b><h3>Formation et suivi</h3><p>Sur chantier, à distance ou en session augmentée. Nous gérons conventions, émargements, évaluations et dossier OPCO.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== FORMATION HSE ==================== -->
-  <section class="section" id="formations">
-    <div class="section-inner">
-
-      <div id="formationHse">
-        <div class="section-header">
-          <span class="section-tag">Formation phare</span>
-          <h2 class="section-title">Regard Sécurité, la formation détection des risques chantier</h2>
-          <p class="section-subtitle">Une journée sur chantier pour apprendre à détecter les risques avec l'IA. Résultats mesurables dès la première session.</p>
-        </div>
-
-        <div class="formation-programme-grid">
-          <!-- Regard Sécurité — carte -->
-          <div>
-            <div class="formation-card" style="margin:0;">
-              <div class="formation-tag formation-tag--hse">
-                <span class="formation-tag-dot"></span>
-                HSE &mdash; Prévention
-              </div>
-              <div class="formation-body">
-                <h3 class="formation-title">Développer son Regard Sécurité sur chantier grâce à l'IA</h3>
-                <p class="formation-duration">1 jour &mdash; Présentiel sur chantier</p>
-                <p class="formation-desc">La seule formation chasse aux risques sur chantier avec IA. Il suffit d'un smartphone. Formation gamifiée, résultats immédiats, accessible à tous (rapports visuels, pas besoin de savoir lire).</p>
-                <p class="formation-public"><strong>Public :</strong> Conducteurs de travaux, chefs de chantier, préventeurs, coordinateurs SPS, nouveaux arrivants</p>
-                <a href="formations.html#regard-securite" class="formation-link">Programme complet &#8594;</a>
-              </div>
-            </div>
-
-            <!-- Video placeholder moved here from hero -->
-            <div style="margin-top:1.5rem;">
-              <a href="https://www.youtube.com/watch?v=1GioarVCvu0" target="_blank" rel="noopener" class="hero-video-placeholder" aria-label="Voir la vidéo de démonstration">
-                <div class="play-btn"></div>
-                <span class="hero-video-label">Voir la démonstration en conditions réelles</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Programme détaillé HSE -->
-          <div>
-            <h3 style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:700;color:var(--bleu-profond);margin-bottom:1.2rem;">Programme de la formation</h3>
-            <ol style="list-style:none;padding:0;">
-              <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-                <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--vert-tech-10);color:var(--vert-tech);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">1</span>
-                Manager la prévention : rôles et responsabilités
-              </li>
-              <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-                <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--vert-tech-10);color:var(--vert-tech);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">2</span>
-                Analyse des risques : fondamentaux et pratique terrain
-              </li>
-              <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-                <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--vert-tech-10);color:var(--vert-tech);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">3</span>
-                Réglementation applicable (Code du travail, DUERP)
-              </li>
-              <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-                <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--vert-tech-10);color:var(--vert-tech);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">4</span>
-                Posture du préventeur sur chantier
-              </li>
-              <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-                <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--vert-tech-10);color:var(--vert-tech);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">5</span>
-                <strong style="color:var(--bleu-profond);">Visites chantier avec smartphone</strong> : détection de risques assistée par IA
-              </li>
-              <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-                <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--vert-tech-10);color:var(--vert-tech);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">6</span>
-                Construire son plan d'actions sécurité
-              </li>
-              <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;font-size:0.95rem;color:var(--gris-texte);">
-                <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--vert-tech-10);color:var(--vert-tech);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">7</span>
-                Les acteurs de la prévention dans l'entreprise
-              </li>
-            </ol>
-            <a href="/besoin#secu" class="btn btn-primary" style="margin-top:1.5rem;">Décrire mon besoin</a>
-          </div>
-        </div>
+  <!-- Experts -->
+  <section class="hv2-band hv2-alt" id="experts">
+    <div class="hv2-w hv2-experts">
+      <div>
+        <h2>Des formateurs qui connaissent le chantier</h2>
+        <p class="hv2-intro">Un réseau d'une trentaine de formateurs, en France, outre-mer et à l'international, autour de deux experts associés.</p>
       </div>
-
-    </div>
-  </section>
-
-  <!-- ==================== TRANSITION GREEN → ORANGE ==================== -->
-  <div style="height:3px;background:linear-gradient(90deg, var(--vert-tech), var(--orange-signal));"></div>
-
-  <!-- ==================== PERSONAS LEAN ==================== -->
-  <section class="section" id="productivite" style="background: linear-gradient(180deg, rgba(249,169,55,0.03) 0%, var(--blanc) 100%);">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag section-tag--orange">Productivité &amp; Lean</span>
-        <h2 class="section-title">Productivité chantier : vos enjeux production</h2>
-        <p class="section-subtitle">Optimisez la performance de vos chantiers avec des outils IA et des méthodes Lean éprouvées.</p>
-      </div>
-
-      <div class="personas-grid">
-        <div class="persona-card persona-card--lean">
-          <div>
-            <p class="persona-situation">Vous constatez des retards et dépassements de budget</p>
-            <p class="persona-solution">Identifiez les gaspillages et temps morts sur vos chantiers. L'IA analyse vos flux de production en temps réel.</p>
-          </div>
-        </div>
-
-        <div class="persona-card persona-card--lean">
-          <div>
-            <p class="persona-situation">Vous pilotez la production de chantiers complexes</p>
-            <p class="persona-solution">Mesurez vos indicateurs de productivité et fiabilisez vos enchaînements de tâches grâce aux données terrain.</p>
-          </div>
-        </div>
-
-        <div class="persona-card persona-card--lean">
-          <div>
-            <p class="persona-situation">Vous devez fiabiliser vos études de prix</p>
-            <p class="persona-solution">Exploitez les données de vos chantiers précédents pour construire des estimations réalistes.</p>
-          </div>
-        </div>
-
-        <div class="persona-card persona-card--lean">
-          <div>
-            <p class="persona-situation">Vous préparez un REX de chantier</p>
-            <p class="persona-solution">Structurez votre retour d'expérience à partir de données factuelles pour améliorer vos futurs projets.</p>
-          </div>
-        </div>
+      <div class="hv2-people">
+        <div class="hv2-person"><picture><source srcset="assets/igor.webp" type="image/webp"><img src="assets/igor.jpg" alt="Igor Canonne" width="88" height="88" loading="lazy"></picture><div><h3>Igor Canonne</h3><p>Expert HSE et intelligence artificielle. Plus de 15 ans en prévention et sécurité dans le BTP.</p></div></div>
+        <div class="hv2-person"><picture><source srcset="assets/julien.webp" type="image/webp"><img src="assets/julien.jpg" alt="Julien Gardette" width="88" height="88" loading="lazy"></picture><div><h3>Julien Gardette</h3><p>Expert Lean Construction. Optimisation de la production et Lean Management appliqués au chantier.</p></div></div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== L'IA EN ACTION (PRODUCTIVITÉ) ==================== -->
-  <section class="section section--alt" id="ia-en-action-prod" style="padding-top:3rem;padding-bottom:3rem;background:linear-gradient(180deg, rgba(249,169,55,0.04) 0%, var(--gris-clair) 100%);">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag section-tag--orange">L'IA en action</span>
-        <h2 class="section-title">Mesurez ce que l'IA mesure sur vos chantiers</h2>
-        <p class="section-subtitle">Cycles de grue, temps morts, ouvrages posés, planning réel : l'IA capte la réalité du chantier en continu. Vos équipes pilotent à partir de données factuelles, pas d'impressions.</p>
+  <!-- Financement -->
+  <section class="hv2-money">
+    <div class="hv2-w hv2-money-in">
+      <div>
+        <h2>Le financement, sans promesse intenable</h2>
+        <p>Beaucoup d'organismes annoncent « 100 % financé ». La réalité dépend de votre OPCO, de votre effectif et du budget déjà consommé dans l'année. Nous préférons vous donner un chiffre juste, avant de signer.</p>
       </div>
-
-      <div class="ia-gallery ia-gallery--lean">
-        <figure class="ia-gallery-item ia-gallery-item--lean">
-          <picture>
-            <source srcset="assets/ia-prod/prod-chronoanalyse.webp" type="image/webp">
-            <img src="assets/ia-prod/prod-chronoanalyse.jpg" alt="Chronoanalyse IA d'un cycle de grue avec détection automatique des séquences" loading="lazy" width="1200" height="561">
-          </picture>
-          <figcaption>Chronoanalyse cycles de grue</figcaption>
-        </figure>
-        <figure class="ia-gallery-item ia-gallery-item--lean">
-          <picture>
-            <source srcset="assets/ia-prod/prod-dashboard.webp" type="image/webp">
-            <img src="assets/ia-prod/prod-dashboard.jpg" alt="Tableau de bord productivité chantier avec indicateurs grue, béton et ouvrages" loading="lazy" width="1200" height="1480">
-          </picture>
-          <figcaption>Tableau de bord productivité</figcaption>
-        </figure>
-        <figure class="ia-gallery-item ia-gallery-item--lean">
-          <picture>
-            <source srcset="assets/ia-prod/prod-planning.webp" type="image/webp">
-            <img src="assets/ia-prod/prod-planning.jpg" alt="Planning Gantt et maquette BIM 3D d'un chantier de gros œuvre" loading="lazy" width="1200" height="619">
-          </picture>
-          <figcaption>Planning réel &amp; maquette BIM</figcaption>
-        </figure>
-        <figure class="ia-gallery-item ia-gallery-item--lean">
-          <picture>
-            <source srcset="assets/ia-prod/prod-dashboard-bis.webp" type="image/webp">
-            <img src="assets/ia-prod/prod-dashboard-bis.jpg" alt="Tableau de bord chantier avec détail volume béton et temps de pose" loading="lazy" width="1200" height="932">
-          </picture>
-          <figcaption>Détail des cycles &amp; volumes</figcaption>
-        </figure>
-      </div>
-
-      <div class="ia-vision">
-        <div class="ia-vision-text">
-          <p><strong>De la production ressentie à la production mesurée.</strong> Sans données, on planifie au doigt mouillé. Avec l'IA, on repère les vrais goulets d'étranglement et les vrais gaspillages, on objective les arbitrages et on installe une culture de l'amélioration continue.</p>
-          <a href="#formationLean" class="btn btn-primary" style="margin-top:1rem;background:var(--orange-signal);">Découvrir la formation Piloter la Productivité &rarr;</a>
-        </div>
-      </div>
+      <ul>
+        <li>Nous identifions votre OPCO et les dispositifs mobilisables.</li>
+        <li>Nous montons le dossier de prise en charge, programme et devis compris.</li>
+        <li>Vous connaissez votre reste à charge avant tout engagement.</li>
+      </ul>
     </div>
   </section>
 
-  <!-- ==================== FORMATION LEAN ==================== -->
-  <section class="section" id="formationLean">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag section-tag--orange">Formation phare</span>
-        <h2 class="section-title">Piloter la Productivité avec l'IA : formation Lean Construction</h2>
-        <p class="section-subtitle">Maîtrisez les outils IA pour identifier les gaspillages, optimiser vos flux de production et animer la performance sur vos chantiers.</p>
-      </div>
-
-      <div class="formation-programme-grid">
-        <!-- Lean — carte -->
-        <div>
-          <div class="formation-card" style="margin:0;">
-            <div class="formation-tag formation-tag--lean">
-              <span class="formation-tag-dot"></span>
-              Productivité / Lean
-            </div>
-            <div class="formation-body">
-              <h3 class="formation-title">Piloter la Productivité avec l'IA</h3>
-              <p class="formation-duration">4 semaines &mdash; Classes virtuelles interactives</p>
-              <p class="formation-desc">Maîtrisez les outils IA pour identifier les gaspillages, optimiser vos flux de production et animer la performance sur vos chantiers.</p>
-              <p class="formation-public"><strong>Public :</strong> Conducteurs de travaux, directeurs de travaux, chefs de chantier, responsables méthodes, spécialistes Lean</p>
-              <a href="formations.html#lean" class="formation-link formation-link--lean">Programme complet &#8594;</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Programme détaillé Lean -->
-        <div>
-          <h3 style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:700;color:var(--bleu-profond);margin-bottom:1.2rem;">Programme de la formation</h3>
-          <ol style="list-style:none;padding:0;">
-            <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-              <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--orange-signal-10);color:var(--orange-signal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">1</span>
-              L'IA au service de l'efficacité opérationnelle
-            </li>
-            <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-              <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--orange-signal-10);color:var(--orange-signal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">2</span>
-              Maîtriser les données pour la chasse aux gaspillages
-            </li>
-            <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-              <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--orange-signal-10);color:var(--orange-signal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">3</span>
-              Animer la performance et la coordination terrain
-            </li>
-            <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;border-bottom:1px solid var(--gris-border);font-size:0.95rem;color:var(--gris-texte);">
-              <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--orange-signal-10);color:var(--orange-signal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">4</span>
-              Amélioration continue et Lean Construction
-            </li>
-            <li style="position:relative;padding:0.8rem 0 0.8rem 2.8rem;font-size:0.95rem;color:var(--gris-texte);">
-              <span style="position:absolute;left:0;top:0.7rem;width:2rem;height:2rem;background:var(--orange-signal-10);color:var(--orange-signal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;">5</span>
-              Plan de progrès personnel et pérennisation
-            </li>
-          </ol>
-          <a href="/besoin#lean" class="btn btn-primary" style="margin-top:1.5rem;background:var(--orange-signal);">Décrire mon besoin</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== TEASER 3 PILLARS ==================== -->
-  <div style="max-width:800px;margin:0 auto;padding:0 1.5rem 3rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;">
-    <a href="#prevention" style="flex:1;min-width:220px;padding:1.2rem 1.5rem;border-radius:8px;border:2px solid var(--vert-tech);background:rgba(7,155,133,0.05);text-align:center;text-decoration:none;">
-      <span style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--vert-tech);">HSE / Prévention</span>
-      <p style="font-family:'Montserrat',sans-serif;font-size:0.9rem;font-weight:600;color:var(--bleu-profond);margin:0.4rem 0 0;">Maîtrisez vos risques sur chantier grâce à l'IA</p>
-    </a>
-    <a href="#productivite" style="flex:1;min-width:220px;padding:1.2rem 1.5rem;border-radius:8px;border:2px solid var(--orange-signal);background:rgba(249,169,55,0.05);text-align:center;text-decoration:none;">
-      <span style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--orange-signal);">Productivité / Lean</span>
-      <p style="font-family:'Montserrat',sans-serif;font-size:0.9rem;font-weight:600;color:var(--bleu-profond);margin:0.4rem 0 0;">Mesurez votre productivité grâce à l'IA</p>
-    </a>
-    <div style="flex:1;min-width:220px;padding:1.2rem 1.5rem;border-radius:8px;border:1px dashed rgba(7,155,133,0.3);background:rgba(7,155,133,0.02);text-align:center;opacity:0.6;">
-      <span style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--vert-tech);">Processus métiers</span>
-      <p style="font-family:'Montserrat',sans-serif;font-size:0.9rem;font-weight:600;color:var(--bleu-profond);margin:0.4rem 0 0;">Optimisez vos processus métiers grâce à l'IA</p>
-      <span style="font-size:0.75rem;color:#a0aec0;font-style:italic;">Bientôt disponible</span>
-    </div>
-  </div>
-
-  <!-- ==================== DIFFÉRENCIANTS ==================== -->
-  <section class="section section--alt" id="pourquoi">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag">Nos engagements</span>
-        <h2 class="section-title">Pourquoi choisir Cresceo pour vos formations IA BTP</h2>
-      </div>
-
-      <div class="diff-grid">
-        <div class="diff-item">
-          <div class="diff-icon diff-icon--vert">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          </div>
-          <h3 class="diff-title">Formation sur le terrain</h3>
-          <p class="diff-desc">Pas en salle de cours. Sur vos chantiers ou en classe virtuelle, avec vos situations réelles.</p>
-        </div>
-
-        <div class="diff-item">
-          <div class="diff-icon diff-icon--orange">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-          </div>
-          <h3 class="diff-title">IA au service du terrain</h3>
-          <p class="diff-desc">L'intelligence artificielle objective la réalité du chantier. Prévention et productivité, données factuelles. (Conforme RGPD)</p>
-        </div>
-
-        <div class="diff-item">
-          <div class="diff-icon diff-icon--vert">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </div>
-          <h3 class="diff-title">Experts terrain +15 ans</h3>
-          <p class="diff-desc">Des formateurs qui connaissent le chantier, pas uniquement la théorie. HSE et Lean construction.</p>
-        </div>
-
-        <div class="diff-item">
-          <div class="diff-icon diff-icon--orange">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-          </div>
-          <h3 class="diff-title">Résultats mesurables</h3>
-          <p class="diff-desc">KPIs avant/après pour prouver le ROI. ×3 en détection de risques, ×2 en identification des gaspillages.</p>
-        </div>
-
-        <a href="qualite.html" class="diff-item" style="text-decoration:none;color:inherit;">
-          <div class="diff-icon diff-icon--vert">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-          </div>
-          <h3 class="diff-title">Certifié Qualiopi</h3>
-          <p class="diff-desc">Organisme de formation certifié Qualiopi. Formations éligibles au financement OPCO Constructys et FAF. <span style="color:var(--vert-tech);font-weight:600;">Voir nos engagements &rarr;</span></p>
-        </a>
-
-        <div class="diff-item">
-          <div class="diff-icon diff-icon--orange">
-            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          </div>
-          <h3 class="diff-title">Simple et flexible</h3>
-          <p class="diff-desc">Un smartphone suffit. Créneaux adaptables, formation gamifiée, résultats immédiats.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== INDICATEURS DE PERFORMANCE ==================== -->
-  <section class="section" style="background:linear-gradient(135deg, rgba(7,155,133,0.04), rgba(249,169,55,0.04));">
-    <div class="section-inner" style="max-width:1000px;">
-      <div class="section-header">
-        <span class="section-tag">Nos résultats</span>
-        <h2 class="section-title">Des formations qui font la différence</h2>
-        <p class="section-subtitle">Indicateurs consolidés sur 8 sessions / réponses participants.</p>
-      </div>
-
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:2rem;">
-        <div style="background:var(--blanc);border:1px solid var(--gris-border);border-top:3px solid var(--vert-tech);border-radius:8px;padding:1.5rem 1rem;text-align:center;">
-          <div style="font-family:'Montserrat',sans-serif;font-size:2rem;font-weight:700;color:var(--vert-tech);">100%</div>
-          <div style="font-size:0.85rem;color:var(--gris-texte);margin-top:0.4rem;font-weight:600;">Satisfaction</div>
-          <div style="font-size:0.7rem;color:#a0aec0;margin-top:0.2rem;">87,5% Très satisfait</div>
-        </div>
-        <div style="background:var(--blanc);border:1px solid var(--gris-border);border-top:3px solid var(--orange-signal);border-radius:8px;padding:1.5rem 1rem;text-align:center;">
-          <div style="font-family:'Montserrat',sans-serif;font-size:2rem;font-weight:700;color:var(--orange-signal);">9,6/10</div>
-          <div style="font-size:0.85rem;color:var(--gris-texte);margin-top:0.4rem;font-weight:600;">Recommandation</div>
-        </div>
-        <div style="background:var(--blanc);border:1px solid var(--gris-border);border-top:3px solid var(--vert-tech);border-radius:8px;padding:1.5rem 1rem;text-align:center;">
-          <div style="font-family:'Montserrat',sans-serif;font-size:2rem;font-weight:700;color:var(--vert-tech);">100%</div>
-          <div style="font-size:0.85rem;color:var(--gris-texte);margin-top:0.4rem;font-weight:600;">Adéquation</div>
-          <div style="font-size:0.7rem;color:#a0aec0;margin-top:0.2rem;">Objectifs / Attentes</div>
-        </div>
-        <div style="background:var(--blanc);border:1px solid var(--gris-border);border-top:3px solid var(--orange-signal);border-radius:8px;padding:1.5rem 1rem;text-align:center;">
-          <div style="font-family:'Montserrat',sans-serif;font-size:2rem;font-weight:700;color:var(--orange-signal);">100%</div>
-          <div style="font-size:0.85rem;color:var(--gris-texte);margin-top:0.4rem;font-weight:600;">Impact terrain</div>
-          <div style="font-size:0.7rem;color:#a0aec0;margin-top:0.2rem;">Utilisabilité pro</div>
-        </div>
-        <div style="background:var(--blanc);border:1px solid var(--gris-border);border-top:3px solid var(--vert-tech);border-radius:8px;padding:1.5rem 1rem;text-align:center;">
-          <div style="font-family:'Montserrat',sans-serif;font-size:2rem;font-weight:700;color:var(--vert-tech);">100%</div>
-          <div style="font-size:0.85rem;color:var(--gris-texte);margin-top:0.4rem;font-weight:600;">Réussite QCM</div>
-          <div style="font-size:0.7rem;color:#a0aec0;margin-top:0.2rem;">Évaluation sommative</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== EXPERTS ==================== -->
-  <section class="section section--dark" id="experts">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag">L'équipe</span>
-        <h2 class="section-title">Nos formateurs experts HSE et Lean Construction</h2>
-        <p class="section-subtitle">Des professionnels du terrain qui forment, accompagnent et font progresser vos équipes.</p>
-      </div>
-
-      <div class="experts-grid">
-        <div class="expert-card">
-          <picture>
-            <source srcset="assets/igor.webp" type="image/webp">
-            <img src="assets/igor.jpg" alt="Igor Canonne, expert HSE et IA chez Cresceo" class="expert-avatar" width="80" height="80" loading="lazy">
-          </picture>
-          <div>
-            <h3 class="expert-name">Igor Canonne</h3>
-            <p class="expert-role">Expert HSE & Intelligence Artificielle</p>
-            <p class="expert-bio">Plus de 15 ans d'expérience en prévention et sécurité dans le BTP. Pionnier de l'application de l'IA à la détection de risques sur chantier. Formateur certifié.</p>
-          </div>
-        </div>
-
-        <div class="expert-card">
-          <picture>
-            <source srcset="assets/julien.webp" type="image/webp">
-            <img src="assets/julien.jpg" alt="Julien Gardette, expert Lean Construction chez Cresceo" class="expert-avatar" width="80" height="80" loading="lazy">
-          </picture>
-          <div>
-            <h3 class="expert-name">Julien Gardette</h3>
-            <p class="expert-role">Expert Lean Construction & BTP</p>
-            <p class="expert-bio">Spécialiste de l'optimisation de production et du Lean Management appliqué à la construction. Accompagne les équipes terrain vers l'excellence opérationnelle.</p>
-          </div>
-        </div>
-      </div>
-
-      <p class="experts-more">Cresceo réunit également des compétences en stratégie digitale, data et communication pour imaginer avec vous les formations de demain.</p>
-    </div>
-  </section>
-
-  <!-- ==================== RÉGLEMENTATION ==================== -->
-  <section class="section section--alt" id="reglementation">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag">Cadre légal</span>
-        <h2 class="section-title">Formation sécurité BTP : vos obligations, nos formations</h2>
-        <p class="section-subtitle">Former à la sécurité et maintenir le DUERP : des obligations du Code du travail auxquelles nos formations répondent directement.</p>
-      </div>
-
-      <div class="reglementation-cards">
-        <div class="reglementation-card">
-          <span class="reglementation-card-article">L4141-1 &middot; R4141-2</span>
-          <h3>Accueil sécurité sur chantier</h3>
-          <p>Formation pratique et appropriée à la sécurité, à l'embauche et à chaque changement de poste.</p>
-        </div>
-        <div class="reglementation-card">
-          <span class="reglementation-card-article">L4141-2 &middot; L4121-1</span>
-          <h3>Formation à la sécurité</h3>
-          <p>Mesures nécessaires pour assurer la sécurité et protéger la santé des travailleurs.</p>
-        </div>
-        <div class="reglementation-card">
-          <span class="reglementation-card-article">L4121-3 &middot; R4121-1</span>
-          <h3>Réalisation du DUERP</h3>
-          <p>Transcrire et mettre à jour les résultats de l'évaluation des risques dans un Document Unique.</p>
-        </div>
-        <div class="reglementation-card">
-          <span class="reglementation-card-article">L4154-2</span>
-          <h3>Renforcée intérim &amp; CDD</h3>
-          <p>Formation renforcée à la sécurité pour les salariés en CDD et intérimaires exposés à des risques particuliers.</p>
-        </div>
-      </div>
-
-      <div style="text-align:center;margin-top:2rem;">
-        <a href="/besoin" class="btn btn-primary">Décrire mon besoin</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== FAQ ==================== -->
   <section class="section" id="faq">
     <div class="section-inner">
       <div class="section-header">
@@ -1113,14 +557,6 @@
           <p>Les formations démarrent à 400 € par participant. Elles sont éligibles à une prise en charge par votre OPCO (Constructys pour le BTP) ou par le FAF pour les indépendants, dans la limite de leurs plafonds horaires. Demandez-nous une estimation de votre reste à charge.</p>
         </details>
         <details class="faq-item">
-          <summary>À qui s'adressent les formations ?</summary>
-          <p>À l'encadrement de chantier du BTP et de l'Industrie : conducteurs et directeurs de travaux, chefs de chantier, préventeurs HSE, responsables méthodes. Regard Sécurité ne demande aucun prérequis.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Comment se déroule une formation ?</summary>
-          <p>En format hybride : classes virtuelles et mission sur vos propres chantiers. Un smartphone suffit pour filmer une visite, la vidéo est analysée par l'IA puis débriefée avec un formateur expert.</p>
-        </details>
-        <details class="faq-item">
           <summary>L'utilisation de l'IA sur chantier respecte-t-elle le RGPD ?</summary>
           <p>Oui. Le cadre RGPD et le floutage des images sont traités dès la première séquence de formation, et les vidéos sont déposées sur une plateforme sécurisée.</p>
         </details>
@@ -1131,22 +567,13 @@
       </div>
     </div>
   </section>
-  <!-- /FAQ -->
 
-  <!-- ==================== PARCOURS BESOIN (composant partagé assets/js/parcours.js) ==================== -->
-  <section class="cta-section" id="contact">
-    <div class="cta-inner pb-inner">
-      <div class="cta-text">
-        <h2>Dites-nous votre besoin, nous trouvons l'expert</h2>
-        <p>Un formateur du BTP ou de l'industrie qui connaît votre métier, et un programme construit sur vos chantiers et vos outils. Un associé Cresceo vous rappelle sous 48 h.</p>
-        <ul class="pb-reas"><li>Diagnostic offert</li><li>Sans engagement</li><li>Organisme certifié Qualiopi</li></ul>
-        <div class="cta-opco">
-          <strong>Le financement, sans promesse intenable</strong><br>
-          Nous identifions votre OPCO, montons le dossier de prise en charge et vous donnons votre reste à charge avant tout engagement. Il dépend de votre OPCO, de votre effectif et du budget déjà utilisé dans l'année.
-        </div>
-      </div>
-
-      <div class="pb-card" data-parcours></div>
+  <!-- Appel final -->
+  <section class="hv2-cta" id="contact">
+    <div class="hv2-w">
+      <h2>Un besoin de formation, même flou ?</h2>
+      <p>Dites-le en deux clics. Un associé vous rappelle sous 48 h avec une première réponse.</p>
+      <a class="hv2-btn" href="/besoin">Décrire mon besoin &rarr;</a>
     </div>
   </section>
 
