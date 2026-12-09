@@ -66,6 +66,7 @@
     .footer a { color: rgba(255,255,255,0.4); text-decoration: none; }
   </style>
   <link rel="stylesheet" href="/assets/css/parcours.css">
+  <style>.consent-reset{min-height:40px;padding:0 1rem;border:1.5px solid #112331;background:#fff;color:#112331;font:600 .9rem 'Montserrat',sans-serif;cursor:pointer}.consent-reset[hidden]{display:none}.consent-etat{font-size:.88rem;color:#4a5568}.maj{font-size:.85rem;color:#4a5568;margin-top:2rem}main h3{margin:1.5rem 0 .4rem}main ul{padding-left:1.2rem;margin:.4rem 0 1rem}main li{margin:.4rem 0;line-height:1.55}</style>
 </head>
 <body>
   <nav class="nav">
@@ -104,8 +105,61 @@
     <h2>Propriété intellectuelle</h2>
     <p>L'ensemble des contenus (textes, images, logos) présents sur ce site sont la propriété de Cresceo SAS ou de ses partenaires. Toute reproduction, même partielle, est interdite sans autorisation préalable.</p>
 
-    <h2>Données personnelles</h2>
-    <p>Ce site ne collecte aucune donnée personnelle. Aucun cookie de suivi n'est utilisé. Les emails envoyés via les liens de contact sont traités conformément au RGPD.</p>
+    <h2 id="donnees-personnelles">Données personnelles</h2>
+    <p>Le responsable du traitement est Cresceo SAS, dont les coordonnées figurent ci-dessus. Pour toute question sur vos données : <a href="mailto:contact@cresceo.fr">contact@cresceo.fr</a>.</p>
+
+    <h3>Formulaire « Décrire mon besoin »</h3>
+    <ul>
+      <li><strong>Données collectées</strong> : votre besoin de formation, le nom de votre entreprise et les informations publiques qui s'y rattachent (SIREN, ville, effectif, code d'activité, convention collective, OPCO), votre prénom, votre téléphone, votre e-mail professionnel, le nombre de personnes à former et la page d'où vous avez envoyé la demande.</li>
+      <li><strong>Finalité</strong> : traiter votre demande, vous rappeler, préparer et vous adresser une proposition de formation.</li>
+      <li><strong>Base légale</strong> : les mesures précontractuelles prises à votre demande (article 6.1.b du RGPD).</li>
+      <li><strong>Destinataires</strong> : les associés de Cresceo chargés de votre demande. La demande est acheminée par e-mail par notre prestataire Formspree, puis enregistrée dans notre outil de gestion de la relation client, Notion. Ces prestataires sont établis aux États-Unis ; les transferts reposent sur les garanties prévues par le RGPD, notamment les clauses contractuelles types de la Commission européenne.</li>
+      <li><strong>Recherche d'entreprise</strong> : pendant la saisie, le seul texte tapé dans le champ « Votre entreprise » est transmis à l'API publique Recherche d'entreprises, service de l'État, pour vous proposer la bonne entreprise. Aucune autre donnée ne lui est envoyée.</li>
+      <li><strong>Durée de conservation</strong> : 3 ans à compter de notre dernier échange, puis suppression. Si une formation est réalisée, les données nécessaires sont conservées pendant la relation contractuelle puis pendant les durées imposées par la loi, notamment 10 ans pour les pièces comptables.</li>
+      <li>Aucune décision automatisée n'est prise à partir de ces données.</li>
+    </ul>
+
+    <h3>E-mails envoyés à contact@cresceo.fr</h3>
+    <p>Les e-mails que vous nous adressez sont utilisés uniquement pour vous répondre, et conservés selon les mêmes durées que les demandes envoyées par le formulaire.</p>
+
+    <h3 id="mesure-audience">Mesure d'audience et cookies</h3>
+    <p>Le site utilise Google Analytics 4 (Google Ireland Limited) pour mesurer sa fréquentation, <strong>uniquement si vous l'acceptez</strong> dans le bandeau affiché à votre première visite. Si vous refusez, aucun cookie de mesure n'est déposé. Si vous acceptez, Google Analytics dépose des cookies (notamment <code>_ga</code>) d'une durée maximale de 13 mois. Votre choix est mémorisé dans votre navigateur.</p>
+    <p><button type="button" class="consent-reset" id="consentReset">Retirer mon consentement</button> <span id="consentEtat" class="consent-etat"></span></p>
+
+    <h3>Journaux techniques de l'hébergeur</h3>
+    <p>L'hébergeur du site, GitHub, traite les adresses IP des visiteurs pour assurer le fonctionnement et la sécurité du service.</p>
+
+    <h3>Formations utilisant l'IA sur chantier</h3>
+    <p>Le traitement des images et vidéos de chantier pendant nos formations (floutage, hébergement, suppression) est décrit sur <a href="qualite.html#rgpd">notre page qualité</a>.</p>
+
+    <h3>Vos droits</h3>
+    <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité de vos données. Pour l'exercer, écrivez à <a href="mailto:contact@cresceo.fr">contact@cresceo.fr</a>. Nous répondons dans un délai d'1 mois. Vous pouvez aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" rel="noopener">www.cnil.fr</a>).</p>
+
+    <p class="maj">Dernière mise à jour : 9 décembre 2026.</p>
+
+    <script>
+      (function () {
+        var b = document.getElementById('consentReset'), e = document.getElementById('consentEtat');
+        function etat() {
+          var v = null;
+          try { v = localStorage.getItem('cresceo_consent'); } catch (x) {}
+          e.textContent = v === 'accepted' ? 'Mesure d’audience : acceptée.' : (v === 'refused' ? 'Mesure d’audience : refusée.' : 'Aucun choix enregistré.');
+          b.hidden = v !== 'accepted';
+        }
+        b.addEventListener('click', function () {
+          try { localStorage.setItem('cresceo_consent', 'refused'); } catch (x) {}
+          document.cookie.split(';').forEach(function (c) {
+            var n = c.split('=')[0].trim();
+            if (n.indexOf('_ga') === 0) {
+              document.cookie = n + '=; Max-Age=0; path=/';
+              document.cookie = n + '=; Max-Age=0; path=/; domain=.' + location.hostname.replace(/^www\./, '');
+            }
+          });
+          etat();
+        });
+        etat();
+      })();
+    </script>
 
     <a href="/" class="back">&larr; Retour à l'accueil</a>
   </main>

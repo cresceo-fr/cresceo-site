@@ -115,7 +115,7 @@
         '<input type="text" name="_gotcha" class="pb-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
         '<button class="pb-btn pb-submit" type="submit">Être rappelé &rarr;</button>' +
         '<div class="pb-err pb-esend"></div>' +
-        '<p class="pb-legal">Vos données servent uniquement à traiter votre demande. <a href="/mentions-legales.html">Confidentialité</a></p>' +
+        '<p class="pb-legal">Vos données servent uniquement à traiter votre demande. <a href="/mentions-legales.html#donnees-personnelles">Confidentialité</a></p>' +
       '</form>' +
       '<div class="pb-view pb-v3 pb-done" hidden>' +
         '<div class="pb-check"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>' +
